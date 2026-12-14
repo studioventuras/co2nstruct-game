@@ -1,0 +1,9 @@
+# Backup do WordPress: contém a base de dados completa (utilizadores, IPs, resultados). Nunca versionar.
+extract/
+# Relatórios e capturas ficam só no Mac (estatísticas da LNEG)
+reports/
+# Gerado pelo build
+dist/
+.DS_Store
+node_modules/
+__pycache__/

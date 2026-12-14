@@ -1,0 +1,32 @@
+{
+  "_doc": "Regras do jogo. Tudo o que a LNEG pode querer calibrar fica aqui; o resto do código não tem números fixos.",
+  "effort": {
+    "enabled": true,
+    "pool": 100,
+    "_costs_doc": "Custo por nível de esforço (1 = €, 2 = €€, 3 = €€€), por fase. Proposta da Cristine, aprovada pela Sofia (e-mail de 01/10/2026).",
+    "costs": {
+      "1": {"1": 1, "2": 3, "3": 5},
+      "2": {"1": 2, "2": 4, "3": 6},
+      "3": {"1": 3, "2": 5, "3": 7}
+    },
+    "_guard_doc": "reserve = bloqueia a opção se ela deixar o jogador sem esforço para as decisões que faltam (nunca trava o jogo); simple = só bloqueia se custar mais do que o saldo.",
+    "guard": "reserve",
+    "show_total": true
+  },
+  "score": {
+    "max": 330
+  },
+  "tracking": {
+    "enabled": true,
+    "url": "api/track.php"
+  },
+  "languages": [
+    {"code": "en", "name": "English", "path": ""},
+    {"code": "pt-pt", "name": "Português", "path": "pt-pt"},
+    {"code": "es", "name": "Español", "path": "es"},
+    {"code": "it", "name": "Italiano", "path": "it"},
+    {"code": "de", "name": "Deutsch", "path": "de"},
+    {"code": "da", "name": "Dansk", "path": "da"},
+    {"code": "el", "name": "Ελληνικά", "path": "el"}
+  ]
+}

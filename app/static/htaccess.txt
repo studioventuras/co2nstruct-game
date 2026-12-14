@@ -1,0 +1,38 @@
+# CO₂nstruct Serious Game — Apache (servidor da LNEG). Publicado como .htaccess na raiz do site.
+Options -Indexes
+DirectoryIndex index.html
+AddDefaultCharset utf-8
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# Endereços antigos do WordPress/QSM -> página do jogo na mesma língua (301 = permanente)
+# /?qsm_quiz=phase-1  ·  /pt-pt/?qsm_quiz=fase-2  ·  /el?qsm_quiz=phase-1
+RewriteCond %{QUERY_STRING} (^|&)qsm_quiz= [NC]
+RewriteRule ^(pt-pt|es|it|de|da|el)/?$ /$1/? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)qsm_quiz= [NC]
+RewriteRule ^$ /? [R=301,L]
+# /construct/phase-1/ (páginas antigas) e páginas do WordPress que deixam de existir
+RewriteRule ^construct/ / [R=301,L]
+RewriteRule ^(wp-admin|wp-login\.php|wp-content|wp-includes|xmlrpc\.php|feed)(/.*)?$ / [R=301,L]
+# /pt-pt sem barra final
+RewriteRule ^(pt-pt|es|it|de|da|el)$ /$1/ [R=301,L]
+</IfModule>
+
+# Dados de uso nunca são servidos ao público
+<IfModule mod_alias.c>
+RedirectMatch 404 ^/api/data/
+</IfModule>
+
+<IfModule mod_headers.c>
+Header always set X-Content-Type-Options "nosniff"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+Header always set X-Frame-Options "SAMEORIGIN"
+Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+<FilesMatch "\.(css|js|jpg|png|svg|webp)$">
+Header set Cache-Control "public, max-age=2592000"
+</FilesMatch>
+<FilesMatch "\.html$">
+Header set Cache-Control "no-cache"
+</FilesMatch>
+</IfModule>

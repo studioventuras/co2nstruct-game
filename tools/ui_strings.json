@@ -1,0 +1,311 @@
+{
+ "_note": {
+  "en": "Textos novos da ferramenta (não existiam no QSM). Rascunho de tradução: precisa da revisão dos parceiros, como a planilha MASTER."
+ },
+ "site_title": {
+  "en": "CO₂nstruct Serious Game",
+  "pt-pt": "CO₂nstruct Serious Game",
+  "es": "CO₂nstruct Serious Game",
+  "it": "CO₂nstruct Serious Game",
+  "de": "CO₂nstruct Serious Game",
+  "da": "CO₂nstruct Serious Game",
+  "el": "CO₂nstruct Serious Game"
+ },
+ "skip_link": {
+  "en": "Skip to the game",
+  "pt-pt": "Saltar para o jogo",
+  "es": "Saltar al juego",
+  "it": "Vai al gioco",
+  "de": "Zum Spiel springen",
+  "da": "Gå til spillet",
+  "el": "Μετάβαση στο παιχνίδι"
+ },
+ "language": {
+  "en": "Language",
+  "pt-pt": "Idioma",
+  "es": "Idioma",
+  "it": "Lingua",
+  "de": "Sprache",
+  "da": "Sprog",
+  "el": "Γλώσσα"
+ },
+ "phase_label": {
+  "en": "Phase {n} of 3",
+  "pt-pt": "Fase {n} de 3",
+  "es": "Fase {n} de 3",
+  "it": "Fase {n} di 3",
+  "de": "Phase {n} von 3",
+  "da": "Fase {n} af 3",
+  "el": "Φάση {n} από 3"
+ },
+ "progress_label": {
+  "en": "Progress in this phase",
+  "pt-pt": "Progresso nesta fase",
+  "es": "Progreso en esta fase",
+  "it": "Avanzamento in questa fase",
+  "de": "Fortschritt in dieser Phase",
+  "da": "Fremskridt i denne fase",
+  "el": "Πρόοδος σε αυτή τη φάση"
+ },
+ "score_label": {
+  "en": "Score",
+  "pt-pt": "Pontuação",
+  "es": "Puntuación",
+  "it": "Punteggio",
+  "de": "Punktzahl",
+  "da": "Point",
+  "el": "Βαθμολογία"
+ },
+ "points_unit": {
+  "en": "points",
+  "pt-pt": "pontos",
+  "es": "puntos",
+  "it": "punti",
+  "de": "Punkte",
+  "da": "point",
+  "el": "πόντοι"
+ },
+ "effort_label": {
+  "en": "Implementation effort",
+  "pt-pt": "Esforço de implementação",
+  "es": "Esfuerzo de implementación",
+  "it": "Sforzo di attuazione",
+  "de": "Umsetzungsaufwand",
+  "da": "Implementeringsindsats",
+  "el": "Προσπάθεια υλοποίησης"
+ },
+ "effort_left": {
+  "en": "{r} of {t} left",
+  "pt-pt": "restam {r} de {t}",
+  "es": "quedan {r} de {t}",
+  "it": "{r} su {t} disponibili",
+  "de": "{r} von {t} übrig",
+  "da": "{r} af {t} tilbage",
+  "el": "απομένουν {r} από {t}"
+ },
+ "effort_cost": {
+  "en": "Effort {n}",
+  "pt-pt": "Esforço {n}",
+  "es": "Esfuerzo {n}",
+  "it": "Sforzo {n}",
+  "de": "Aufwand {n}",
+  "da": "Indsats {n}",
+  "el": "Προσπάθεια {n}"
+ },
+ "tier_1": {
+  "en": "low effort",
+  "pt-pt": "esforço baixo",
+  "es": "esfuerzo bajo",
+  "it": "sforzo basso",
+  "de": "geringer Aufwand",
+  "da": "lav indsats",
+  "el": "χαμηλή προσπάθεια"
+ },
+ "tier_2": {
+  "en": "medium effort",
+  "pt-pt": "esforço médio",
+  "es": "esfuerzo medio",
+  "it": "sforzo medio",
+  "de": "mittlerer Aufwand",
+  "da": "middel indsats",
+  "el": "μέτρια προσπάθεια"
+ },
+ "tier_3": {
+  "en": "high effort",
+  "pt-pt": "esforço alto",
+  "es": "esfuerzo alto",
+  "it": "sforzo alto",
+  "de": "hoher Aufwand",
+  "da": "høj indsats",
+  "el": "υψηλή προσπάθεια"
+ },
+ "not_enough": {
+  "en": "Not enough effort left for this option",
+  "pt-pt": "Não há esforço suficiente para esta opção",
+  "es": "No queda esfuerzo suficiente para esta opción",
+  "it": "Sforzo insufficiente per questa opzione",
+  "de": "Nicht genug Aufwand für diese Option übrig",
+  "da": "Ikke nok indsats tilbage til denne mulighed",
+  "el": "Δεν απομένει αρκετή προσπάθεια για αυτή την επιλογή"
+ },
+ "reserve_hint": {
+  "en": "Keep enough effort for the decisions still ahead.",
+  "pt-pt": "Guarda esforço suficiente para as decisões que ainda faltam.",
+  "es": "Guarda esfuerzo suficiente para las decisiones que quedan.",
+  "it": "Conserva abbastanza sforzo per le decisioni che restano.",
+  "de": "Behalte genug Aufwand für die noch ausstehenden Entscheidungen.",
+  "da": "Gem nok indsats til de beslutninger, der mangler.",
+  "el": "Κράτησε αρκετή προσπάθεια για τις αποφάσεις που απομένουν."
+ },
+ "announce_select": {
+  "en": "Selected. {cost} effort. {r} of {t} effort left. Score {s} points.",
+  "pt-pt": "Selecionado. Esforço {cost}. Restam {r} de {t} de esforço. Pontuação {s} pontos.",
+  "es": "Seleccionado. Esfuerzo {cost}. Quedan {r} de {t} de esfuerzo. Puntuación {s} puntos.",
+  "it": "Selezionato. Sforzo {cost}. Sforzo disponibile {r} su {t}. Punteggio {s} punti.",
+  "de": "Ausgewählt. Aufwand {cost}. {r} von {t} Aufwand übrig. Punktzahl {s} Punkte.",
+  "da": "Valgt. Indsats {cost}. {r} af {t} indsats tilbage. {s} point.",
+  "el": "Επιλέχθηκε. Προσπάθεια {cost}. Απομένουν {r} από {t}. Βαθμολογία {s} πόντοι."
+ },
+ "choose_first": {
+  "en": "Choose an option to continue.",
+  "pt-pt": "Escolhe uma opção para continuar.",
+  "es": "Elige una opción para continuar.",
+  "it": "Scegli un'opzione per continuare.",
+  "de": "Wähle eine Option, um fortzufahren.",
+  "da": "Vælg en mulighed for at fortsætte.",
+  "el": "Επίλεξε μια απάντηση για να συνεχίσεις."
+ },
+ "your_score": {
+  "en": "Your score",
+  "pt-pt": "A tua pontuação",
+  "es": "Tu puntuación",
+  "it": "Il tuo punteggio",
+  "de": "Deine Punktzahl",
+  "da": "Dine point",
+  "el": "Η βαθμολογία σου"
+ },
+ "effort_used": {
+  "en": "Effort used",
+  "pt-pt": "Esforço usado",
+  "es": "Esfuerzo usado",
+  "it": "Sforzo usato",
+  "de": "Eingesetzter Aufwand",
+  "da": "Brugt indsats",
+  "el": "Προσπάθεια που χρησιμοποιήθηκε"
+ },
+ "effort_remaining": {
+  "en": "Effort left",
+  "pt-pt": "Esforço restante",
+  "es": "Esfuerzo restante",
+  "it": "Sforzo rimanente",
+  "de": "Verbleibender Aufwand",
+  "da": "Resterende indsats",
+  "el": "Προσπάθεια που απομένει"
+ },
+ "scorecard": {
+  "en": "Your game, phase by phase",
+  "pt-pt": "O teu jogo, fase a fase",
+  "es": "Tu partida, fase a fase",
+  "it": "La tua partita, fase per fase",
+  "de": "Dein Spiel, Phase für Phase",
+  "da": "Dit spil, fase for fase",
+  "el": "Το παιχνίδι σου, φάση προς φάση"
+ },
+ "col_phase": {
+  "en": "Phase",
+  "pt-pt": "Fase",
+  "es": "Fase",
+  "it": "Fase",
+  "de": "Phase",
+  "da": "Fase",
+  "el": "Φάση"
+ },
+ "col_total": {
+  "en": "Total",
+  "pt-pt": "Total",
+  "es": "Total",
+  "it": "Totale",
+  "de": "Gesamt",
+  "da": "I alt",
+  "el": "Σύνολο"
+ },
+ "profile_label": {
+  "en": "Your profile",
+  "pt-pt": "O teu perfil",
+  "es": "Tu perfil",
+  "it": "Il tuo profilo",
+  "de": "Dein Profil",
+  "da": "Din profil",
+  "el": "Το προφίλ σου"
+ },
+ "funding": {
+  "en": "This project has received funding from the European Union’s Horizon Europe research and innovation programme under grant agreement No. 101056862 – CO2NSTRUCT",
+  "pt-pt": "Este projeto recebeu financiamento do programa de investigação e inovação Horizonte Europa da União Europeia, ao abrigo do acordo de subvenção n.º 101056862 – CO2NSTRUCT",
+  "es": "Este proyecto ha recibido financiación del programa de investigación e innovación Horizonte Europa de la Unión Europea en virtud del acuerdo de subvención n.º 101056862 – CO2NSTRUCT",
+  "it": "Questo progetto ha ricevuto finanziamenti dal programma di ricerca e innovazione Orizzonte Europa dell’Unione europea nell’ambito della convenzione di sovvenzione n. 101056862 – CO2NSTRUCT",
+  "de": "Dieses Projekt wurde im Rahmen des Forschungs- und Innovationsprogramms Horizont Europa der Europäischen Union unter der Finanzhilfevereinbarung Nr. 101056862 – CO2NSTRUCT gefördert",
+  "da": "Dette projekt har modtaget støtte fra Den Europæiske Unions forsknings- og innovationsprogram Horisont Europa under tilskudsaftale nr. 101056862 – CO2NSTRUCT",
+  "el": "Το έργο αυτό έχει λάβει χρηματοδότηση από το πρόγραμμα έρευνας και καινοτομίας «Ορίζων Ευρώπη» της Ευρωπαϊκής Ένωσης βάσει της συμφωνίας επιχορήγησης αριθ. 101056862 – CO2NSTRUCT"
+ },
+ "funded_alt": {
+  "en": "Funded by the European Union",
+  "pt-pt": "Financiado pela União Europeia",
+  "es": "Financiado por la Unión Europea",
+  "it": "Finanziato dall’Unione europea",
+  "de": "Finanziert von der Europäischen Union",
+  "da": "Finansieret af Den Europæiske Union",
+  "el": "Χρηματοδοτείται από την Ευρωπαϊκή Ένωση"
+ },
+ "accessibility": {
+  "en": "Accessibility statement",
+  "pt-pt": "Declaração de acessibilidade",
+  "es": "Declaración de accesibilidad",
+  "it": "Dichiarazione di accessibilità",
+  "de": "Erklärung zur Barrierefreiheit",
+  "da": "Tilgængelighedserklæring",
+  "el": "Δήλωση προσβασιμότητας"
+ },
+ "rights": {
+  "en": "© 2026 CO2NSTRUCT – All Rights Reserved",
+  "pt-pt": "© 2026 CO2NSTRUCT – Todos os direitos reservados",
+  "es": "© 2026 CO2NSTRUCT – Todos los derechos reservados",
+  "it": "© 2026 CO2NSTRUCT – Tutti i diritti riservati",
+  "de": "© 2026 CO2NSTRUCT – Alle Rechte vorbehalten",
+  "da": "© 2026 CO2NSTRUCT – Alle rettigheder forbeholdes",
+  "el": "© 2026 CO2NSTRUCT – Με την επιφύλαξη παντός δικαιώματος"
+ },
+ "resume": {
+  "en": "Continue where you left off",
+  "pt-pt": "Continuar onde paraste",
+  "es": "Continuar donde lo dejaste",
+  "it": "Riprendi da dove eri rimasto",
+  "de": "Dort weitermachen, wo du aufgehört hast",
+  "da": "Fortsæt hvor du slap",
+  "el": "Συνέχισε από εκεί που σταμάτησες"
+ },
+ "restart": {
+  "en": "Start again",
+  "pt-pt": "Recomeçar",
+  "es": "Empezar de nuevo",
+  "it": "Ricomincia",
+  "de": "Neu beginnen",
+  "da": "Start forfra",
+  "el": "Ξεκίνα από την αρχή"
+ },
+ "btn_start_game": {
+  "en": "Start Game",
+  "pt-pt": "Começar o jogo",
+  "es": "Empezar el juego",
+  "it": "Inizia il gioco",
+  "de": "Spiel starten",
+  "da": "Start spillet",
+  "el": "Έναρξη παιχνιδιού"
+ },
+ "btn_start_phase": {
+  "en": "Start Quiz",
+  "pt-pt": "Começar",
+  "es": "Empezar",
+  "it": "Inizia",
+  "de": "Starten",
+  "da": "Start",
+  "el": "Έναρξη"
+ },
+ "btn_next": {
+  "en": "Next",
+  "pt-pt": "Seguinte",
+  "es": "Siguiente",
+  "it": "Avanti",
+  "de": "Weiter",
+  "da": "Næste",
+  "el": "Επόμενο"
+ },
+ "btn_submit": {
+  "en": "Submit",
+  "pt-pt": "Ver resultado",
+  "es": "Ver resultado",
+  "it": "Vedi risultato",
+  "de": "Ergebnis anzeigen",
+  "da": "Se resultat",
+  "el": "Δες το αποτέλεσμα"
+ }
+}

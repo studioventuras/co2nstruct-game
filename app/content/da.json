@@ -1,0 +1,800 @@
+{
+ "lang": "da",
+ "ui": {
+  "_note": "Textos novos da ferramenta (não existiam no QSM). Rascunho de tradução: precisa da revisão dos parceiros, como a planilha MASTER.",
+  "site_title": "CO₂nstruct Serious Game",
+  "skip_link": "Gå til spillet",
+  "language": "Sprog",
+  "phase_label": "Fase {n} af 3",
+  "progress_label": "Fremskridt i denne fase",
+  "score_label": "Point",
+  "points_unit": "point",
+  "effort_label": "Implementeringsindsats",
+  "effort_left": "{r} af {t} tilbage",
+  "effort_cost": "Indsats {n}",
+  "tier_1": "lav indsats",
+  "tier_2": "middel indsats",
+  "tier_3": "høj indsats",
+  "not_enough": "Ikke nok indsats tilbage til denne mulighed",
+  "reserve_hint": "Gem nok indsats til de beslutninger, der mangler.",
+  "announce_select": "Valgt. Indsats {cost}. {r} af {t} indsats tilbage. {s} point.",
+  "choose_first": "Vælg en mulighed for at fortsætte.",
+  "your_score": "Dine point",
+  "effort_used": "Brugt indsats",
+  "effort_remaining": "Resterende indsats",
+  "scorecard": "Dit spil, fase for fase",
+  "col_phase": "Fase",
+  "col_total": "I alt",
+  "profile_label": "Din profil",
+  "funding": "Dette projekt har modtaget støtte fra Den Europæiske Unions forsknings- og innovationsprogram Horisont Europa under tilskudsaftale nr. 101056862 – CO2NSTRUCT",
+  "funded_alt": "Finansieret af Den Europæiske Union",
+  "accessibility": "Tilgængelighedserklæring",
+  "rights": "© 2026 CO2NSTRUCT – Alle rettigheder forbeholdes",
+  "resume": "Fortsæt hvor du slap",
+  "restart": "Start forfra",
+  "btn_start_game": "Start spillet",
+  "btn_start_phase": "Start",
+  "btn_next": "Næste",
+  "btn_submit": "Se resultat"
+ },
+ "phases": [
+  {
+   "n": 1,
+   "intro": "<h1><strong>Velkommen til CO₂nstruct Serious Game</strong></h1>\n\n\n<h2><strong>Cirkulær økonomi for EU’s klimaneutralitet i 2050</strong></h2>\n<h3>Kan cirkulær økonomi hjælpe Europa med at nå sine klimamål?  </h3>\n<h3>Se, hvor meget du kan ændre byggeriets værdikæde for at reducere udledninger og materialeforbrug.  </h3>\n<p>Spillet blev udviklet inden for projektet <a href=\"https://co2nstruct.dtu.dk/\">CO2NSTRUCT</a>. Vi undersøgte cirkularitet &amp; klimaindsats for bygninger og værdikæderne for cement, stål, mursten og glas.</p>",
+   "screens": [
+    {
+     "id": 46,
+     "title": "Byggeri er udbredt i al økonomisk aktivitet.",
+     "html": "<h4>Alene i EU står bygge- og anlægssektoren for 9 % af bruttonationalproduktet (BNP) og 18 millioner jobs.<br><br>Men bygge- og anlægssektoren er afhængig af <strong>ikke-fornybare ressourcer til energi og materialer.</strong><br><br>Produktionen og brugen af byggematerialer som cement, stål og glas bidrager markant til sektorens CO2-aftryk.<br><br><strong>Derfor er den en af de største udledere af drivhusgasser og står for 34 % af det globale energiforbrug og 37 % af de globale udledninger.</strong></h4>",
+     "image": null,
+     "kind": "info"
+    },
+    {
+     "id": 47,
+     "title": "Vi har brug for byggeri!",
+     "html": "<h4><strong>Skiftet til en CO2-neutral økonomi vil kræve enorme byggeindsatser.</strong></h4> <h4>Byggematerialerne, hvad vi bygger, og hvordan vi bygger, vil spille en nøglerolle i afkarboniseringen.</h4> <h4><strong>Men ikke alt handler om CO<sub>2</sub>.</strong> <br><br>Ud over bidraget til drivhusgasudledninger genererer byggesektoren årligt cirka en milliard ton byggeaffald, hvilket gør den til en af de største affaldskilder globalt.</h4> <h4>Vi skal sikre, at byggeriet ikke øger drivhusgasudledninger, ødelægger økosystemer eller forværrer sociale uligheder og sundhedsproblemer.</h4> <h4>Vi kan ikke tænke på klimaneutralitet uden at tænke på cirkularitet i byggeriet.</h4> <h4><strong>Spil spillet og se, om cirkulær økonomi kan hjælpe Europa med at nå sine klimamål!</strong></h4>",
+     "image": null,
+     "kind": "info"
+    },
+    {
+     "id": 45,
+     "title": "Vælg din profil:",
+     "html": "<h3><strong>Du er ved at gå i gang!</strong>  Vil cirkulær økonomi hjælpe dig med at gøre Europa CO2-neutralt?</h3> <h3>Du kan vælge at spille dette spil som en af følgende:</h3> <h3>Hvem vælger du?</h3>",
+     "image": null,
+     "kind": "profile",
+     "options": [
+      {
+       "i": 0,
+       "image": "media/Carla-1.png",
+       "caption": "Carla Carbon – Politiker, der arbejder med lovgivning om CO2-neutralitet og bæredygtig grøn energi."
+      },
+      {
+       "i": 1,
+       "image": "media/Verda-1.png",
+       "caption": "Verda Green – Teenageraktivist i en miljø-NGO dedikeret til globale klimakampagner."
+      },
+      {
+       "i": 2,
+       "image": "media/Gina-1.png",
+       "caption": "Gina Factory – Driftsdirektør i industrisektorer med fokus på moderne produktion."
+      },
+      {
+       "i": 3,
+       "image": "media/Bob-1.png",
+       "caption": "Bob Builder – Leder i en stor byggevirksomhed med speciale i miljøvenlige byggeprojekter."
+      },
+      {
+       "i": 4,
+       "image": "media/Rico-1.png",
+       "caption": "Rico Tech – Iværksætter, der arbejder med innovative teknologier designet til at skabe grønne systemer."
+      },
+      {
+       "i": 5,
+       "image": "media/Mario-1.png",
+       "caption": "Mario Circulare – Ansvarlig for kommunale programmer for affaldshåndtering og genbrug i byer."
+      }
+     ]
+    },
+    {
+     "id": 39,
+     "title": "FASE 1 — 2026 til 2030",
+     "html": "<h3>Inden 2030 skal EU reducere drivhusgasudledningerne (GHG) med 55 % i forhold til 1990-niveauet! Kan en accelereret overgang til cirkulære praksisser i byggesektoren og industrien hjælpe? Presset på råmaterialer, industrielle udledninger og logistiske ineffektiviteter vokser. Beslutninger, der træffes nu, kan forme det næste årti.   </h3>",
+     "image": "media/factory.jpg",
+     "kind": "info"
+    },
+    {
+     "id": 1,
+     "title": "Efterspørgslen efter genanvendte materialer vokser hurtigt, og markedsvolatilitet lægger pres på branchen. Dine beslutninger vil afgøre forsyningskædernes stabilitet. ",
+     "html": "<h3>Hvilket tiltag bør prioriteres for at ændre profilen af forbrugte råmaterialer i byggematerialeindustrien?</h3>",
+     "image": "media/refinery-platform.jpg",
+     "kind": "question",
+     "answers": [
+      {
+       "i": 0,
+       "text": "Erstat 20 % af jomfruelige råmaterialer med genanvendte, uanset omkostningerne.",
+       "points": 10.0,
+       "tier": 3
+      },
+      {
+       "i": 1,
+       "text": "Indfør gradvise mål, der øger ambitionen for at erstatte % af jomfruelige råmaterialer med genanvendte.",
+       "points": 15.0,
+       "tier": 2
+      },
+      {
+       "i": 2,
+       "text": "Indfør frivillige audits af genanvendt indhold.",
+       "points": 5.0,
+       "tier": 1
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "title": "Byggesektoren møder stigende krav om gennemsigtighed. Forbrugere og myndigheder efterspørger mere information om råmaterialernes oprindelse og deres CO2-aftryk. ",
+     "html": "<h3>Hvordan kan vi fremme en mere cirkulær og gennemsigtig forsyningskæde?</h3>",
+     "image": "media/building-under-construction.jpg",
+     "kind": "question",
+     "answers": [
+      {
+       "i": 0,
+       "text": "Kræv digitale pas for alle materialer. Det er en digital registrering med information på tværs af materialernes livscyklus.",
+       "points": 15.0,
+       "tier": 1
+      },
+      {
+       "i": 1,
+       "text": "Identificér, i hvilken mine eller hvilket stenbrud i Europa råmaterialerne (jernmalm, sand, kalksten, ler) oprindeligt blev udvundet",
+       "points": 10.0,
+       "tier": 2
+      },
+      {
+       "i": 2,
+       "text": "Importér kun materialer fra uden for Europa, når de opfylder verificerede bæredygtighedskriterier, fx lav indlejret CO₂, genanvendt indhold, ansvarlig sourcing eller holdbarhed",
+       "points": 5.0,
+       "tier": 3
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "title": "Europæiske og globale agenturer advarer om, at industriens drivhusgasudledninger (GHG) er højere end forventet. Der er brug for handling. ",
+     "html": "<h3>Hvordan kan industriel dekarbonisering fremmes?</h3>",
+     "image": "media/Industrial-buildings-and-office-76.jpg",
+     "kind": "question",
+     "answers": [
+      {
+       "i": 0,
+       "text": "Hæv obligatoriske mål for energieffektivitet og støt øget genanvendelse af materialer som stål og glas (glasskår) for at reducere udledninger.",
+       "points": 15.0,
+       "tier": 1
+      },
+      {
+       "i": 1,
+       "text": "Målrettet finansiel, regulatorisk og teknisk støtte til virksomheder, der frivilligt går forrest i at tage innovative teknologier i brug.",
+       "points": 10.0,
+       "tier": 3
+      },
+      {
+       "i": 2,
+       "text": "Giv moderate tilskud til teknologiske fremskridt for ikke at underminere konkurrenceevnen.",
+       "points": 5.0,
+       "tier": 2
+      }
+     ]
+    },
+    {
+     "id": 10,
+     "title": "Millioner af bygninger er stadig energieffektive, hvilket bidrager til fortsatte udledninger og høje omkostninger. Mange boliger i EU står tomme, men der bliver stadig bygget flere. ",
+     "html": "<h3>Hvordan kan udledninger forbundet med bygningers opførelse og brug reduceres?</h3>",
+     "image": "media/city-isometrica.jpg",
+     "kind": "question",
+     "answers": [
+      {
+       "i": 0,
+       "text": "Frem delte boligmodeller.",
+       "points": 15.0,
+       "tier": 3
+      },
+      {
+       "i": 1,
+       "text": "Flere oplysningskampagner.",
+       "points": 5.0,
+       "tier": 1
+      },
+      {
+       "i": 2,
+       "text": "Brug biobrændstoffer og elektrificér bulldozere og andre entreprenørmaskiner",
+       "points": 10.0,
+       "tier": 2
+      }
+     ]
+    },
+    {
+     "id": 11,
+     "title": "Mængden af bygge- og nedrivningsaffald vokser, og deponierne nærmer sig maksimal kapacitet.",
+     "html": "<h3>Hvordan kan vi blive bedre til at håndtere bygge- og nedrivningsaffald?<br></h3>",
+     "image": "media/edificio-in-costruzione.jpg",
+     "kind": "question",
+     "answers": [
+      {
+       "i": 0,
+       "text": "Frem selektiv nedrivning sammen med obligatorisk sortering og genanvendelse i høj kvalitet af bygge- og nedrivningsaffald.",
+       "points": 15.0,
+       "tier": 3
+      },
+      {
+       "i": 1,
+       "text": "Opret pilot-genbrugscentre for at forebygge produktion af bygge- og nedrivningsaffald.",
+       "points": 10.0,
+       "tier": 2
+      },
+      {
+       "i": 2,
+       "text": "Fortsæt med deponering, men på en mere omhyggelig måde ved at komprimere affaldet mere.",
+       "points": 5.0,
+       "tier": 1
+      }
+     ]
+    },
+    {
+     "id": 41,
+     "title": "Overgangen til en cirkulær byggesektor bremses af mangel på faglærte til selektiv nedrivning, materialesortering, remanufacturing og cirkulært byggeri.",
+     "html": "<h3>Hvordan skal denne mangel på arbejdskraft håndteres?</h3>",
+     "image": "media/city3.jpg",
+     "kind": "question",
+     "answers": [
+      {
+       "i": 0,
+       "text": "Etablér offentligt finansierede fast-track-uddannelsesforløb i cirkulære kompetencer inden for selektiv nedrivning, materialegenindvinding og remanufacturing. Opdatér pensum, og skab incitamenter til cirkulære job på tværs af værdikæden.",
+       "points": 15.0,
+       "tier": 2
+      },
+      {
+       "i": 1,
+       "text": "Investér i forskning og digitalisering med fokus på mindre arbejdskraftintensive løsninger – det kan dog tage noget tid.",
+       "points": 10.0,
+       "tier": 3
+      },
+      {
+       "i": 2,
+       "text": "Øg tilgængeligheden af arbejdskraft og forbedr produktiviteten inden for eksisterende byggepraksis.",
+       "points": 5.0,
+       "tier": 1
+      }
+     ]
+    },
+    {
+     "id": 48,
+     "title": "BONUS!",
+     "html": "<h3>Godt gået! Dine handlinger indtil nu har gjort det muligt at spare millioner af m3 ferskvand! <br><br>Ved at forbruge færre råmaterialer og producere mindre kan vi spare vand, der bruges i minedrift &amp; stenbrud, i industrielle processer og i byggeriet.<br></h3>",
+     "image": "media/1f3c6.svg",
+     "kind": "bonus",
+     "answers": [
+      {
+       "i": 0,
+       "text": "Saml 5 point!",
+       "points": 5.0,
+       "tier": 0
+      }
+     ]
+    },
+    {
+     "id": 16,
+     "title": "I 2029 lægger alvorlig boligmangel kombineret med voldsomme storme og tørke pres på regeringer og virksomheder og kræver hurtige beslutninger.",
+     "html": "<h3>Hvordan skal EU’s cirkularitets- og klimapolitikker justeres?</h3>",
+     "image": "media/city-1.jpg",
+     "kind": "question",
+     "answers": [
+      {
+       "i": 0,
+       "text": "Fremme ombygning af ubeboede bygninger og sikre, at de er klimarobuste og har netto-nul energiforbrug.",
+       "points": 15.0,
+       "tier": 1
+      },
+      {
+       "i": 1,
+       "text": "Øg budgettet til klimabegrænsning og klimatilpasning.",
+       "points": 10.0,
+       "tier": 3
+      },
+      {
+       "i": 2,
+       "text": "Byg hurtigt flere boliger for at sikre ordentlige levevilkår.",
+       "points": 5.0,
+       "tier": 2
+      }
+     ]
+    }
+   ],
+   "buttons": {
+    "start_quiz_survey_text": "Start spillet",
+    "next_button_text": "Næste",
+    "previous_button_text": "Forrige",
+    "submit_button_text": "Næste"
+   },
+   "result": {
+    "icon": "1f6a7",
+    "html": "<h1>Godt gået! Fase 1 er fuldført. </h1>\n<p>Du gør det rigtig godt – hold momentum!</p>\nDin score\n{{p:1}}\nOptjente point\n<h3>Skal vi fortsætte?</h3>",
+    "button": "Næste fase →",
+    "target_phase": 2,
+    "title": "Godt gået! Fase 1 er fuldført.",
+    "subtitle": "Du gør det rigtig godt – hold momentum!",
+    "score_label": "Din score",
+    "score": "{{p:1}}",
+    "points_label": "Optjente point",
+    "continue": "Skal vi fortsætte?"
+   }
+  },
+  {
+   "n": 2,
+   "intro": "<h1><strong>FASE 2 — 2031 til 2040</strong></h1>\n<h3>Den cirkulære økonomi bliver central i Europas klimapolitik for klimaneutralitet. Nye teknologier opstår, og industrien moderniseres hurtigt. Årtiet er præget af teknologiske fremskridt, men også af nye geopolitiske og økonomiske sårbarheder.  </h3>",
+   "screens": [
+    {
+     "id": 17,
+     "title": "Presset på jomfruelige råmaterialer når historiske niveauer globalt, og regeringer søger løsninger.",
+     "html": "<h3>Hvordan kan vi komme videre med at reducere udvindingen af jomfruelige råmaterialer?</h3>",
+     "image": "media/Building-under-construction-9.jpg",
+     "kind": "question",
+     "answers": [
+      {
+       "i": 0,
+       "text": "Forbedr udvindingseffektiviteten og sikr dermed en stabil forsyning af jomfruelige råmaterialer",
+       "points": 5.0,
+       "tier": 1
+      },
+      {
+       "i": 1,
+       "text": "Skalér genbrug og højkvalitetsgenanvendelse og skab stærke markeder for sekundære materialer",
+       "points": 15.0,
+       "tier": 3
+      },
+      {
+       "i": 2,
+       "text": "Brug afgifter eller prissætning til at afspejle miljøomkostningerne ved udvinding af jomfruelige råmaterialer",
+       "points": 10.0,
+       "tier": 2
+      }
+     ]
+    },
+    {
+     "id": 18,
+     "title": "Fragmenterede værdikæder i byggeriet skaber tab af materialer, som kunne reintegreres i økonomien.",
+     "html": "<h3>Hvordan skaber man mere cirkulære værdikæder med lavere drivhusgasudledninger?</h3>",
+     "image": "media/Recycling-center-isometric-5.jpg",
+     "kind": "question",
+     "answers": [
+      {
+       "i": 0,
+       "text": "Opret regionale knudepunkter for genfremstilling, genbrug og avanceret genanvendelse, koblet til lokal logistik og industriel symbiose, for at reducere livscyklusudledninger af drivhusgasser.",
+       "points": 15.0,
+       "tier": 3
+      },
+      {
+       "i": 1,
+       "text": "Forbedr effektiviteten i eksisterende forsyningskæder for at reducere materialespild og sænke omkostningerne uden større strukturelle ændringer.",
+       "points": 5.0,
+       "tier": 1
+      },
+      {
+       "i": 2,
+       "text": "Reducér materialetab ved at forbedre samarbejdet, standardisere processer og øge genanvendelsen.",
+       "points": 10.0,
+       "tier": 2
+      }
+     ]
+    },
+    {
+     "id": 19,
+     "title": "Byggematerialeindustrien står over for stadig mere ambitiøse klimamål.",
+     "html": "<h3>Hvordan kan fabrikker moderniseres for at opnå næsten nul udledninger?</h3>",
+     "image": "media/biofuel-power-station.jpg",
+     "kind": "question",
+     "answers": [
+      {
+       "i": 0,
+       "text": "Elektrificering og vedvarende energi kombineret med cirkulære praksisser som brug af genanvendte input (stålskrot, glasskår, masovnsslagge i cementproduktion) for at reducere både energi- og procesudledninger",
+       "points": 15.0,
+       "tier": 3
+      },
+      {
+       "i": 1,
+       "text": "Forbedr anlægseffektiviteten, skift til lavkulstof-energikilder, og øg brugen af genanvendte materialer, hvor det er muligt.",
+       "points": 10.0,
+       "tier": 2
+      },
+      {
+       "i": 2,
+       "text": "Stol på CO₂-kreditter og importerede materialer.",
+       "points": 5.0,
+       "tier": 1
+      }
+     ]
+    },
+    {
+     "id": 20,
+     "title": "Bygninger, der er designet uden fleksibilitet, bliver hurtigt forældede og skaber ekstra udledninger ved nybyggeri og renovering.",
+     "html": "<h3>Hvordan kan bygningers brugstid forlænges?</h3>",
+     "image": "media/city.jpg",
+     "kind": "question",
+     "answers": [
+      {
+       "i": 0,
+       "text": "Indfør miljøcertificering og mærkning baseret på livscyklus-kulstofvurdering for at fremme renovering.",
+       "points": 10.0,
+       "tier": 3
+      },
+      {
+       "i": 1,
+       "text": "Design bygninger til tilpasning og lang levetid: muliggør fleksible planløsninger, design til adskillelse, brug holdbare og genanvendelige materialer. Støt vedligehold og renoveringer for at undgå for tidlig nedrivning",
+       "points": 15.0,
+       "tier": 2
+      },
+      {
+       "i": 2,
+       "text": "Maintain buildings through routine repairs and periodic renovations to delay the need for replacement. Use renewable energy during construction & renovation.",
+       "points": 5.0,
+       "tier": 1
+      }
+     ]
+    },
+    {
+     "id": 21,
+     "title": "Transport af tunge byggematerialer bidrager til udledninger. Cirkulær økonomi, som lokalt genbrug og genfremstilling, kan hjælpe med at reducere drivhusgasudledninger. ",
+     "html": "<h3>Hvordan kan transportudledninger reduceres gennem cirkulær økonomi i byggebranchen?</h3>",
+     "image": "media/warehouse9.jpg",
+     "kind": "question",
+     "answers": [
+      {
+       "i": 0,
+       "text": "Renover transportflåden og fasthold produktions- og genbrugspraksis.",
+       "points": 5.0,
+       "tier": 2
+      },
+      {
+       "i": 1,
+       "text": "Frem lette og modulære materialer for at reducere ture og forbedre logistikeffektiviteten.",
+       "points": 10.0,
+       "tier": 1
+      },
+      {
+       "i": 2,
+       "text": "Skab regionale netværk for genbrug og genfremstilling for at reducere transportafstande og behovet for primære materialer.",
+       "points": 15.0,
+       "tier": 3
+      }
+     ]
+    },
+    {
+     "id": 22,
+     "title": "Mange byggematerialer mister stadig værdi ved slutningen af en bygnings levetid. Trods deres store genbrugspotentiale begrænser manglen på organiserede systemer og velfungerende markeder deres reintegration i produktionskredsløbet. ",
+     "html": "<h3>Hvad kan fremskynde genbrug af byggematerialer?</h3>",
+     "image": "media/Metropolis-Transportation-with-Elevated-Rail.jpg",
+     "kind": "question",
+     "answers": [
+      {
+       "i": 0,
+       "text": "Gå fuld fart frem og skab et europæisk marked for genbrugte byggematerialer (stål, planglas, mursten og cement) med certificering, sikkerhedsstandarder og fuld sporbarhed.",
+       "points": 15.0,
+       "tier": 3
+      },
+      {
+       "i": 1,
+       "text": "Begræns genbrug til pilot- eller småskala-projekter for at vurdere omkostninger og risici før bredere udbredelse. Begræns genbrug, hvor det er økonomisk rentabelt.",
+       "points": 10.0,
+       "tier": 2
+      },
+      {
+       "i": 2,
+       "text": "Udvikl standarder for genbrug (og mens dette står på, fortsæt med at fremme affaldsnyttiggørelse og genanvendelse gennem bedre bortskaffelsespraksis).",
+       "points": 5.0,
+       "tier": 1
+      }
+     ]
+    },
+    {
+     "id": 50,
+     "title": "BONUS!",
+     "html": "<h3>Dine valg betaler sig!<br><br>Med mere cirkularitet blev der skabt nye jobs knyttet til nye virksomheder som selektiv nedrivning, affaldsbehandling til genbrug og dele-/udlejningstjenester for bygninger.<br></h3>",
+     "image": "media/1f3c6.svg",
+     "kind": "bonus",
+     "answers": [
+      {
+       "i": 0,
+       "text": "Saml 5 point!",
+       "points": 5.0,
+       "tier": 0
+      }
+     ]
+    },
+    {
+     "id": 43,
+     "title": "Internationale spændinger kompromitterer i alvorlig grad adgangen til silicasand til produktion af planglas. Denne forstyrrelse øger presset på forsyningskæderne og understreger behovet for cirkulære materialalternativer. ",
+     "html": "<h3>Hvad er den bedste måde at reagere på?</h3>",
+     "image": "media/Magazzino-zona-industriale-56.jpg",
+     "kind": "question",
+     "answers": [
+      {
+       "i": 0,
+       "text": "Maksimér glasgenanvendelse (brug af glasskår), forbedr indsamlingssystemer, og redesign produkter til at bruge flere sekundære materialer, samtidig med at energibehov og udledninger sænkes",
+       "points": 15.0,
+       "tier": 3
+      },
+      {
+       "i": 1,
+       "text": "Øg genanvendelsesraterne og forbedr effektiviteten i brugen af råmaterialer i glasproduktion.",
+       "points": 10.0,
+       "tier": 1
+      },
+      {
+       "i": 2,
+       "text": "Sikr alternative kilder til jomfrueligt silicasand og styrk forsyningskædens robusthed for at fastholde produktionsniveauerne.",
+       "points": 5.0,
+       "tier": 2
+      }
+     ]
+    },
+    {
+     "id": 44,
+     "title": "I 2038 står industrisektoren over for en uventet stigning i drivhusgasudledninger, knyttet til lavere materialegenbrug og forstyrrelser i forsyningen af genanvendte materialer. Politisk og socialt pres kræver hurtige svar. ",
+     "html": "<h3>Hvad bør der gøres for at bremse udledninger ved at styrke den cirkulære økonomi?</h3>",
+     "image": "media/solar-farm-panels.jpg",
+     "kind": "question",
+     "answers": [
+      {
+       "i": 0,
+       "text": "Indfør hastetiltag for cirkularitet, herunder højere genbrugsrater og stærkere selektiv indsamling",
+       "points": 15.0,
+       "tier": 2
+      },
+      {
+       "i": 1,
+       "text": "Secure raw material supply via new suppliers and use efficiency and CO2 capture & storage (CCS) to manage rising emissions",
+       "points": 5.0,
+       "tier": 3
+      },
+      {
+       "i": 2,
+       "text": "Gennemfør hurtige audits af cirkulære værdikæder for at identificere materialetab og iværksætte korrigerende tiltag.",
+       "points": 10.0,
+       "tier": 1
+      }
+     ]
+    }
+   ],
+   "buttons": {
+    "start_quiz_survey_text": "Start",
+    "next_button_text": "Næste",
+    "previous_button_text": "Forrige",
+    "submit_button_text": "Næste"
+   },
+   "result": {
+    "icon": "1f33f",
+    "html": "<h1>Godt gået! Fase 2 er fuldført. </h1>\n<p>Du gør det godt – hold momentum!</p>\n<strong>Din score</strong><br>\n{{sum:1,2}}\nOptjente point<br>\n<h3>Skal vi fortsætte?</h3>",
+    "button": "Næste fase →",
+    "target_phase": 3,
+    "title": "Godt gået! Fase 2 er fuldført.",
+    "subtitle": "Du gør det godt – hold momentum!",
+    "score_label": "Din score",
+    "score": "{{sum:1,2}}",
+    "points_label": "Optjente point",
+    "continue": "Skal vi fortsætte?"
+   }
+  },
+  {
+   "n": 3,
+   "intro": "<h1><strong>FASE 3 — 2041 til 2060</strong></h1>\n<h3>Europa bevæger sig mod CO₂-neutralitet. Avancerede teknologier gør det muligt at genvinde næsten alle materialer, og vedvarende energi dominerer industrien. Men der opstår nye udfordringer i takt med den stigende kompleksitet i cirkulære systemer.  </h3>",
+   "screens": [
+    {
+     "id": 28,
+     "title": "På grund af dekarbonisering har vi brug for massiv renovering af eksisterende bygninger. Samtidig bliver gamle bygninger revet ned. Der er et enormt potentiale for materialegenindvinding.  ",
+     "html": "<h3>Hvordan kan materialegenindvinding maksimeres?</h3>",
+     "image": "media/industrial-city-building1.jpg",
+     "kind": "question",
+     "answers": [
+      {
+       "i": 0,
+       "text": "Ved at bruge robotdemontering til præcis selektiv adskillelse og genbrug af materialer og komponenter.",
+       "points": 15.0,
+       "tier": 3
+      },
+      {
+       "i": 1,
+       "text": "Ved at bruge selektiv nedrivning til at genanvende stålskrot, glasskår og tegl fra mursten.",
+       "points": 10.0,
+       "tier": 2
+      },
+      {
+       "i": 2,
+       "text": "Ved at bruge konventionel nedrivning og øge materialegenindvindingen fra bygge- og nedrivningsaffald.",
+       "points": 5.0,
+       "tier": 1
+      }
+     ]
+    },
+    {
+     "id": 29,
+     "title": "Branchen nærmer sig nul udledninger, men materialespild, procesudledninger og afhængighed af primære råmaterialer består. En dybere omstilling til cirkulær økonomi kan håndtere de resterende kilder. ",
+     "html": "<h3>Hvordan kan cirkulær økonomi understøtte målet om nul udledninger?</h3>",
+     "image": "media/Magazzino-zona-industriale-56.jpg",
+     "kind": "question",
+     "answers": [
+      {
+       "i": 0,
+       "text": "Luk de resterende kredsløb ved at maksimere materiale-effektiviteten, mere genbrug og genanvendelse, erstatte input med højt CO2-aftryk (fx klinker i cementproduktion) og bruge industriel symbiose til at eliminere restudledninger på tværs af værdikæden",
+       "points": 15.0,
+       "tier": 3
+      },
+      {
+       "i": 1,
+       "text": "Understøt nul udledninger ved at øge genanvendelsesraterne, forbedre materiale-effektiviteten og reducere afhængigheden af primære råmaterialer, hvor det er muligt.",
+       "points": 10.0,
+       "tier": 1
+      },
+      {
+       "i": 2,
+       "text": "Oprethold lineær produktion baseret på primære råmaterialer og energiintensive processer med afhængighed af CO2-fangst og -lagring.",
+       "points": 5.0,
+       "tier": 2
+      }
+     ]
+    },
+    {
+     "id": 30,
+     "title": "Digitalisering understøtter et cirkulært bygget miljø gennem værktøjer som BIM og materialepas. De gør det lettere at genbruge, reducere affald og begrænse ressource-tab. ",
+     "html": "<h3>Hvordan kan materialecirkularitet og dekarbonisering fremmes i byggeri gennem redesign?</h3>",
+     "image": "media/city-isometric-12.jpg",
+     "kind": "question",
+     "answers": [
+      {
+       "i": 0,
+       "text": "Redesigne bygninger til cirkularitet med digitale værktøjer: brug BIM og digitale materialepas til at muliggøre modulært design, adskillelse og genbrug, samtidig med at materiale-effektivitet og lav-CO2-valg optimeres på tværs af hele livscyklussen",
+       "points": 15.0,
+       "tier": 3
+      },
+      {
+       "i": 1,
+       "text": "Forbedr bygningsdesign gennem digitalisering for at øge effektiviteten og reducere omkostningerne, med begrænset fokus på materialegenbrug eller cirkularitet.",
+       "points": 5.0,
+       "tier": 2
+      },
+      {
+       "i": 2,
+       "text": "Brug digitale værktøjer i design til at forbedre materiale-effektiviteten, spore materialer og understøtte genanvendelse og bedre byggeprocesser.",
+       "points": 10.0,
+       "tier": 1
+      }
+     ]
+    },
+    {
+     "id": 31,
+     "title": "På trods af afkarbonisering af flåder bidrager transport af byggematerialer stadig til udledninger. Når cirkulære praksisser som lokalt genbrug og kortere forsyningskæder breder sig, skal logistiksystemerne blive bedre! ",
+     "html": "<h3>Hvordan kan et CO2-neutralt transportsystem, der er kompatibelt med den cirkulære økonomi i byggesektoren, sikres?</h3>",
+     "image": "media/industrial-factory-and-logistic-warehouse.jpg",
+     "kind": "question",
+     "answers": [
+      {
+       "i": 0,
+       "text": "Skab et fuldt afkarboniseret logistiknetværk, der integrerer flåder uden CO2-udledning med regionale centre for indsamling, genbrug og genfremstilling.",
+       "points": 15.0,
+       "tier": 3
+      },
+      {
+       "i": 1,
+       "text": "Fokusér på at elektrificere flåden og forbedre logistikplanlægningen – ingen grund til at reorganisere værdikæder eller fremme materialenærhed.",
+       "points": 10.0,
+       "tier": 2
+      },
+      {
+       "i": 2,
+       "text": "Fuldt afkarboniser flåden er prioriteten. Brændstoffer med lavt og nul CO2-aftryk kan håndtere lange lineære kæder og lange transportafstande.",
+       "points": 5.0,
+       "tier": 1
+      }
+     ]
+    },
+    {
+     "id": 51,
+     "title": "BONUS!",
+     "html": "<h3><strong>Dine valg gjorde det muligt at minimere arealforbruget.<br><br>Fordi vi nu forbruger mindre, bruger vi 13 % til 34 % mindre m2 land om året. Vi skal bruge land til udvinding af råmaterialer, forarbejdning og transport, og vi har også brug for land at bygge på. <br><br>Lavere arealforbrug giver mindre tab af biodiversitet og mindre eutrofiering.<br></strong></h3>",
+     "image": "media/1f3c6.svg",
+     "kind": "bonus",
+     "answers": [
+      {
+       "i": 0,
+       "text": "Saml 5 point!",
+       "points": 5.0,
+       "tier": 0
+      }
+     ]
+    },
+    {
+     "id": 32,
+     "title": "Konsolideringen af cirkulært byggeri afhænger af stabile regler for genbrug, materialemarkeder og lavemissionsproduktion.",
+     "html": "<h3>Hvordan kan det sikres?</h3>",
+     "image": "media/Tower-and-solar-panels-for-alternative-energy.jpg",
+     "kind": "question",
+     "answers": [
+      {
+       "i": 0,
+       "text": "Vedtag bindende EU-lovgivning med obligatoriske mål for deling, genbrug, cirkularitet og standarder for sporbarhed.",
+       "points": 15.0,
+       "tier": 3
+      },
+      {
+       "i": 1,
+       "text": "Frem anbefalinger og best practices på frivillig basis.",
+       "points": 5.0,
+       "tier": 1
+      },
+      {
+       "i": 2,
+       "text": "Sørg for sammenhængende politikker, der støtter industriel produktion og sikrer stabil adgang til materialer, med gradvise forbedringer af bæredygtighedspraksis.",
+       "points": 10.0,
+       "tier": 2
+      }
+     ]
+    },
+    {
+     "id": 33,
+     "title": "Inden 2050 skal EU træffe de endelige beslutninger, der er nødvendige for at opnå cirkulær og bæredygtig klimaneutralitet. I byggeriet afhænger det af, om principperne for cirkulær økonomi bliver den dominerende model. ",
+     "html": "<h3>Hvilken endelig strategi bør vedtages?</h3>",
+     "image": "media/city-2.jpg",
+     "kind": "question",
+     "answers": [
+      {
+       "i": 0,
+       "text": "Indfør fuld cirkularitet gennem deling, storskala genbrug, korte materialekæder, digitalisering, dekarboniseret logistik og europæisk samarbejde.",
+       "points": 15.0,
+       "tier": 3
+      },
+      {
+       "i": 1,
+       "text": "Styrk gradvist cirkulære praksisser gennem trinvise forbedringer af eksisterende politikker.",
+       "points": 10.0,
+       "tier": 1
+      },
+      {
+       "i": 2,
+       "text": "Fokusér kun på reduktion af drivhusgasser og CO2-fangst i store udledende sektorer som cement, stål, mursten og planglas.",
+       "points": 5.0,
+       "tier": 2
+      }
+     ]
+    }
+   ],
+   "buttons": {
+    "start_quiz_survey_text": "Start",
+    "next_button_text": "Næste",
+    "previous_button_text": "Forrige",
+    "submit_button_text": "Se resultat"
+   },
+   "endings": [
+    {
+     "icon": "1f6a7",
+     "html": "<h1>Der er gjort fremskridt, men udfordringerne består.</h1>\n<p>De nuværende tiltag er stadig ikke nok til at nå klimamålene.<br>Din score: {{sum:1,2,3}} point ud af 330.</p>\n\n\n<p>Hej!</p>\n<p>Dine valg har forbedret effektiviteten i byggeriets værdikæde (udvinding af råmaterialer, produktion af cement, planglas, stål og keramiske mursten, byggeri og renovering, transport og håndtering ved endt levetid). Øget genanvendelse er nu udbredt i hele EU. </p>\n<p>Men for at imødekomme EU-befolkningens behov opføres der flere og flere nye bygninger (boliger og andre). For at nå målene om klimaneutralitet skal alle eksisterende bygninger renoveres, og der skal bygges nye anlæg til vedvarende el, fx havvindmølleparker. Dette nybyggeri forbruger store mængder materialer med store miljøpåvirkninger. Der åbnes nye miner og stenbrud, og importen af skrot, sand og andre materialer fra uden for Europa stiger.   </p>\n<p>Denne vej til CO₂-neutralitet er ikke cirkulær og har derfor negative miljøpåvirkninger på bl.a. biodiversitet, vandressourcer og luftkvalitet. Den kunne have opnået et CO₂-neutralt EU lettere, billigere og mere bæredygtigt, hvis den havde valgt en højere grad af cirkularitet. </p>\n<h2>Tak!</h2>\n\n<hr>\n\n<h3>Vil du prøve en anden strategi?</h3>",
+     "button": "Spil igen",
+     "target_phase": 1,
+     "min": 120.0,
+     "max": 189.0
+    },
+    {
+     "icon": "1f33f",
+     "html": "<h1>Der er gjort store fremskridt!</h1>\n<p>EU’s klimaneutralitet er sikret. Men for at nå dertil er forbruget af naturressourcer i og uden for EU steget til bekymrende niveauer.<br>Din score: {{sum:1,2,3}} point ud af 330. </p>\n\n\n<p>Hej!</p>\n<p>Dine valg har forbedret effektiviteten i byggeriets værdikæde (udvinding af råmaterialer, produktion af cement, planglas, stål og keramiske mursten, byggeri og renovering, transport og håndtering ved endt levetid). Øget genanvendelse er nu udbredt i hele EU. </p>\n<p>Men for at imødekomme EU-befolkningens behov opføres der flere og flere nye bygninger (boliger og andre). For at nå målene om klimaneutralitet skal alle eksisterende bygninger renoveres, og der skal bygges nye anlæg til vedvarende el, fx havvindmølleparker. Dette nybyggeri forbruger store mængder materialer med store miljøpåvirkninger. Der åbnes nye miner og stenbrud, og importen af skrot, sand og andre materialer fra uden for Europa stiger.   </p>\n<p>Denne vej til CO₂-neutralitet er ikke cirkulær og har derfor negative miljøpåvirkninger på bl.a. biodiversitet, vandressourcer og luftkvalitet. Den kunne have opnået et CO₂-neutralt EU lettere, billigere og mere bæredygtigt, hvis den havde valgt en højere grad af cirkularitet. </p>\n<h2>Tak!</h2>\n\n<hr>\n\n<h3>Vil du prøve en anden strategi?</h3>",
+     "button": "Spil igen",
+     "target_phase": 1,
+     "min": 190.0,
+     "max": 259.0
+    },
+    {
+     "icon": "1f3c6",
+     "html": "<h1>Tillykke!</h1>\n<p>Dine beslutninger har sat byggesektoren på rette vej mod klimaneutralitet.<br>Din score: {{sum:1,2,3}} point ud af 330.</p>\n\n\n<p>Hej!</p>\n<p>Gennem spillet har du formået at <strong>reducere drivhusgasudledninger</strong> forbundet med fremstilling af byggematerialer, deres transport og opførelsen af bygninger og havvindmølleparker, samtidig med at du har øget cirkulariteten gennem redesign, deling, genbrug og genanvendelse.</p>\n<p>Det er i tråd med EU’s klima- og miljømål og viser, at byggeriets værdikæde (udvinding af råmaterialer, produktion af cement, glas, stål og keramiske mursten, byggeri og renovering, transport og håndtering ved endt levetid) kan bidrage til en cirkulær og dermed mere bæredygtig klimaneutralitet.</p>\n<p>Resultaterne viser, at velinformerede og integrerede beslutninger på tværs af værdikæden opfylder EU-borgernes behov med mindre ressourceforbrug og færre udledninger.</p>\n<h2>Tak!</h2>\n\n<hr>\n\n<h3>Vil du prøve en anden strategi?</h3>",
+     "button": "Spil igen",
+     "target_phase": 1,
+     "min": 260.0,
+     "max": 330.0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,800 @@
+{
+ "lang": "es",
+ "ui": {
+  "_note": "Textos novos da ferramenta (não existiam no QSM). Rascunho de tradução: precisa da revisão dos parceiros, como a planilha MASTER.",
+  "site_title": "CO₂nstruct Serious Game",
+  "skip_link": "Saltar al juego",
+  "language": "Idioma",
+  "phase_label": "Fase {n} de 3",
+  "progress_label": "Progreso en esta fase",
+  "score_label": "Puntuación",
+  "points_unit": "puntos",
+  "effort_label": "Esfuerzo de implementación",
+  "effort_left": "quedan {r} de {t}",
+  "effort_cost": "Esfuerzo {n}",
+  "tier_1": "esfuerzo bajo",
+  "tier_2": "esfuerzo medio",
+  "tier_3": "esfuerzo alto",
+  "not_enough": "No queda esfuerzo suficiente para esta opción",
+  "reserve_hint": "Guarda esfuerzo suficiente para las decisiones que quedan.",
+  "announce_select": "Seleccionado. Esfuerzo {cost}. Quedan {r} de {t} de esfuerzo. Puntuación {s} puntos.",
+  "choose_first": "Elige una opción para continuar.",
+  "your_score": "Tu puntuación",
+  "effort_used": "Esfuerzo usado",
+  "effort_remaining": "Esfuerzo restante",
+  "scorecard": "Tu partida, fase a fase",
+  "col_phase": "Fase",
+  "col_total": "Total",
+  "profile_label": "Tu perfil",
+  "funding": "Este proyecto ha recibido financiación del programa de investigación e innovación Horizonte Europa de la Unión Europea en virtud del acuerdo de subvención n.º 101056862 – CO2NSTRUCT",
+  "funded_alt": "Financiado por la Unión Europea",
+  "accessibility": "Declaración de accesibilidad",
+  "rights": "© 2026 CO2NSTRUCT – Todos los derechos reservados",
+  "resume": "Continuar donde lo dejaste",
+  "restart": "Empezar de nuevo",
+  "btn_start_game": "Empezar el juego",
+  "btn_start_phase": "Empezar",
+  "btn_next": "Siguiente",
+  "btn_submit": "Ver resultado"
+ },
+ "phases": [
+  {
+   "n": 1,
+   "intro": "<h1><strong>Te damos la bienvenida al Serious Game CO₂nstruct</strong></h1>\n\n\n<h2><strong>Economía circular para la neutralidad climática de la UE en 2050</strong></h2>\n<h3>¿Puede la economía circular ayudar a Europa a alcanzar sus objetivos climáticos?  </h3>\n<h3>Mira hasta dónde puedes cambiar la cadena de valor de la construcción para reducir emisiones y consumo de materiales.  </h3>\n<p>El juego fue desarrollado dentro del proyecto <a href=\"https://co2nstruct.dtu.dk/\">CO2NSTRUCT</a>. Estudiamos la circularidad y la mitigación climática para edificios y las cadenas de valor del cemento, el acero, los ladrillos y el vidrio.</p>",
+   "screens": [
+    {
+     "id": 46,
+     "title": "La construcción está presente en toda la actividad económica.",
+     "html": "<h4>Solo en la Unión Europea, el sector de la construcción representa el 9 % del producto interior bruto (PIB) y 18 millones de puestos de trabajo.<br><br>Sin embargo, el sector de la construcción depende de <strong>recursos no renovables para obtener energía y materiales.</strong><br><br>La producción y utilización de materiales de construcción como el cemento, el acero y el vidrio contribuyen significativamente a la huella de carbono del sector.<br><br><strong>En consecuencia, este es uno de los mayores emisores de gases de efecto invernadero, responsable del 34 % del consumo energético mundial y del 37 % de las emisiones globales.</strong></h4>",
+     "image": null,
+     "kind": "info"
+    },
+    {
+     "id": 47,
+     "title": "¡Necesitamos la construcción!",
+     "html": "<h4><strong>La transición hacia una economía neutra en carbono requerirá grandes esfuerzos de construcción.</strong></h4> <h4>Los materiales de construcción, qué construimos y cómo lo hacemos desempeñarán un papel clave en la descarbonización.</h4> <h4><strong>Pero no todo es CO<sub>2</sub>.</strong> <br><br>Además de contribuir a las emisiones de GEI, el sector de la construcción genera aproximadamente mil millones de toneladas de escombros anualmente, lo que lo convierte en una de las mayores fuentes de residuos a nivel mundial.</h4> <h4>Debemos garantizar que la construcción no aumente las emisiones de GEI, ni destruya los ecosistemas, ni agrave las desigualdades sociales y los problemas de salud.</h4> <h4>No podemos pensar en la neutralidad climática sin pensar en la circularidad de la construcción.</h4> <h4><strong>¡Juega y comprueba si la economía circular puede ayudar a Europa a alcanzar sus objetivos climáticos!</strong></h4>",
+     "image": null,
+     "kind": "info"
+    },
+    {
+     "id": 45,
+     "title": "Elige tu perfil:",
+     "html": "<h3><strong>¡Estás a punto de empezar!</strong> ¿Ayudará la economía circular a que Europa sea climáticamente neutra?</h3> <h3>Puedes elegir jugar a este juego como uno de los siguientes:</h3> <h3>¿A quién eliges?</h3>",
+     "image": null,
+     "kind": "profile",
+     "options": [
+      {
+       "i": 0,
+       "image": "media/Carla-1.png",
+       "caption": "Carla Carbon - Responsable política dedicada a la legislación sobre neutralidad de carbono y energía verde sostenible."
+      },
+      {
+       "i": 1,
+       "image": "media/Verda-1.png",
+       "caption": "Verda Green - Activista adolescente en una ONG ambiental dedicada a campañas climáticas globales."
+      },
+      {
+       "i": 2,
+       "image": "media/Gina-1.png",
+       "caption": "Gina Factory - Directora de operaciones en sectores de empresas industriales centrados en la fabricación moderna."
+      },
+      {
+       "i": 3,
+       "image": "media/Bob-1.png",
+       "caption": "Bob Builder - Ejecutivo de una importante empresa de construcción especializada en proyectos de edificación respetuosos con el medioambiente."
+      },
+      {
+       "i": 4,
+       "image": "media/Rico-1.png",
+       "caption": "Rico Tech - Emprendedor que trabaja con tecnologías innovadoras diseñadas para crear sistemas ecológicos."
+      },
+      {
+       "i": 5,
+       "image": "media/Mario-1.png",
+       "caption": "Mario Circulare - Responsable de programas de gestión de residuos municipales y reciclaje urbano."
+      }
+     ]
+    },
+    {
+     "id": 39,
+     "title": "FASE 1 — 2026 a 2030",
+     "html": "<h3>Para 2030, la Unión Europea debe reducir las emisiones de gases de efecto invernadero (GEI) en un 55% en comparación con los niveles de 1990. ¿Puede ayudar la transición acelerada a prácticas circulares en el sector de la construcción y la industria? La presión sobre las materias primas, las emisiones industriales y las ineficiencias logísticas está creciendo. Las decisiones tomadas ahora pueden dar forma a la próxima década.   </h3>",
+     "image": "media/factory.jpg",
+     "kind": "info"
+    },
+    {
+     "id": 1,
+     "title": "La demanda de materiales reciclados está creciendo rápidamente, y la volatilidad del mercado está presionando a la industria. Tus decisiones determinarán la estabilidad de las cadenas de suministro. ",
+     "html": "<h3>Para cambiar el perfil de las materias primas consumidas en la industria de materiales de construcción, ¿qué medida debería priorizarse?</h3>",
+     "image": "media/refinery-platform.jpg",
+     "kind": "question",
+     "answers": [
+      {
+       "i": 0,
+       "text": "Sustituir el 20 % de las materias primas vírgenes por recicladas, sin importar el coste.",
+       "points": 10.0,
+       "tier": 3
+      },
+      {
+       "i": 1,
+       "text": "Implementar objetivos graduales que aumenten la ambición de sustituir el % de materias primas vírgenes por recicladas.",
+       "points": 15.0,
+       "tier": 2
+      },
+      {
+       "i": 2,
+       "text": "Introducir auditorías voluntarias de contenido reciclado.",
+       "points": 5.0,
+       "tier": 1
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "title": "El sector de la construcción se enfrenta a demandas crecientes de transparencia. Consumidores y reguladores piden más información sobre el origen de las materias primas y su huella de carbono. ",
+     "html": "<h3>¿Cómo promover una cadena de suministro más circular y transparente?</h3>",
+     "image": "media/building-under-construction.jpg",
+     "kind": "question",
+     "answers": [
+      {
+       "i": 0,
+       "text": "Exigir pasaportes digitales para todos los materiales. Se trata de un registro digital con información de todo el ciclo de vida de los materiales.",
+       "points": 15.0,
+       "tier": 1
+      },
+      {
+       "i": 1,
+       "text": "Identificar en qué mina o cantera de Europa se extrajeron originalmente las materias primas (mineral de hierro, arena, caliza, arcilla).",
+       "points": 10.0,
+       "tier": 2
+      },
+      {
+       "i": 2,
+       "text": "Importar materiales de fuera de Europa solo cuando cumplan criterios de sostenibilidad verificados, como baja huella de carbono incorporada, contenido reciclado, abastecimiento responsable o durabilidad.",
+       "points": 5.0,
+       "tier": 3
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "title": "Agencias europeas y globales advierten que las emisiones de GEI de la industria son más altas de lo esperado. Se necesita acción. ",
+     "html": "<h3>¿Cómo se puede fomentar la descarbonización industrial?</h3>",
+     "image": "media/Industrial-buildings-and-office-76.jpg",
+     "kind": "question",
+     "answers": [
+      {
+       "i": 0,
+       "text": "Aumentar los objetivos obligatorios de eficiencia energética y apoyar el aumento del reciclaje de materiales como el acero y el vidrio (calcín) para reducir las emisiones.",
+       "points": 15.0,
+       "tier": 1
+      },
+      {
+       "i": 1,
+       "text": "Apoyo financiero, regulatorio y técnico específico a empresas que actúen voluntariamente como pioneras en la adopción de tecnologías innovadoras.",
+       "points": 10.0,
+       "tier": 3
+      },
+      {
+       "i": 2,
+       "text": "Subvencionar moderadamente los avances tecnológicos para no socavar la competitividad.",
+       "points": 5.0,
+       "tier": 2
+      }
+     ]
+    },
+    {
+     "id": 10,
+     "title": "Millones de edificios siguen siendo ineficientes energéticamente, contribuyendo a emisiones continuas y altos costes. Muchas viviendas en la UE están vacías, pero se siguen construyendo más. ",
+     "html": "<h3>¿Cómo se pueden reducir las emisiones asociadas a la construcción y uso de edificios?</h3>",
+     "image": "media/city-isometrica.jpg",
+     "kind": "question",
+     "answers": [
+      {
+       "i": 0,
+       "text": "Promover modelos de vivienda compartida.",
+       "points": 15.0,
+       "tier": 3
+      },
+      {
+       "i": 1,
+       "text": "Más campañas de concienciación.",
+       "points": 5.0,
+       "tier": 1
+      },
+      {
+       "i": 2,
+       "text": "Usar biocombustibles y electrificar las excavadoras y otra maquinaria de construcción.",
+       "points": 10.0,
+       "tier": 2
+      }
+     ]
+    },
+    {
+     "id": 11,
+     "title": "La cantidad de residuos de construcción y demolición está creciendo, y los vertederos se acercan a su capacidad máxima.",
+     "html": "<h3>¿Cómo gestionar mejor los residuos de construcción y demolición?<br></h3>",
+     "image": "media/edificio-in-costruzione.jpg",
+     "kind": "question",
+     "answers": [
+      {
+       "i": 0,
+       "text": "Promover la demolición selectiva, junto con la clasificación obligatoria y el reciclaje de alta calidad de los residuos de construcción y demolición.",
+       "points": 15.0,
+       "tier": 3
+      },
+      {
+       "i": 1,
+       "text": "Crear centros piloto de reutilización para evitar la generación de residuos de construcción y demolición.",
+       "points": 10.0,
+       "tier": 2
+      },
+      {
+       "i": 2,
+       "text": "Continúa con el vertido en vertedero, pero de forma más cuidadosa compactando más los residuos.",
+       "points": 5.0,
+       "tier": 1
+      }
+     ]
+    },
+    {
+     "id": 41,
+     "title": "La transición hacia un sector de la construcción circular se está ralentizando por la escasez de trabajadores cualificados en demolición selectiva, clasificación de materiales, refabricación y construcción circular.",
+     "html": "<h3>¿Cómo debería abordarse esta escasez de mano de obra?</h3>",
+     "image": "media/city3.jpg",
+     "kind": "question",
+     "answers": [
+      {
+       "i": 0,
+       "text": "Establece programas de formación acelerada financiados con fondos públicos para competencias circulares en demolición selectiva, recuperación de materiales y remanufactura. Actualiza los planes de estudio y crea incentivos para empleos circulares en toda la cadena de valor.",
+       "points": 15.0,
+       "tier": 2
+      },
+      {
+       "i": 1,
+       "text": "Invierte en investigación y digitalización para lograr soluciones menos intensivas en mano de obra; aunque esto puede llevar tiempo.",
+       "points": 10.0,
+       "tier": 3
+      },
+      {
+       "i": 2,
+       "text": "Aumenta la disponibilidad de mano de obra y mejora la productividad dentro de las prácticas de construcción existentes.",
+       "points": 5.0,
+       "tier": 1
+      }
+     ]
+    },
+    {
+     "id": 48,
+     "title": "¡BONUS!",
+     "html": "<h3>¡Bien hecho! ¡Tus acciones hasta ahora han permitido ahorrar millones de m3 de agua dulce! <br><br>Al consumir menos materias primas y producir menos, podemos ahorrar el agua utilizada en la minería y las canteras, en los procesos industriales y en la construcción.<br></h3>",
+     "image": "media/1f3c6.svg",
+     "kind": "bonus",
+     "answers": [
+      {
+       "i": 0,
+       "text": "¡Consigue 5 puntos!",
+       "points": 5.0,
+       "tier": 0
+      }
+     ]
+    },
+    {
+     "id": 16,
+     "title": "En 2029, una grave escasez de vivienda, junto con tormentas intensas y sequías, presiona a gobiernos y empresas, y exige decisiones rápidas.",
+     "html": "<h3>¿Cómo deberían ajustarse las políticas de circularidad y clima de la UE?</h3>",
+     "image": "media/city-1.jpg",
+     "kind": "question",
+     "answers": [
+      {
+       "i": 0,
+       "text": "Promueve la reconversión de edificios desocupados, asegurando que sean resilientes al clima y de energía neta cero.",
+       "points": 15.0,
+       "tier": 1
+      },
+      {
+       "i": 1,
+       "text": "Aumenta el presupuesto destinado a la mitigación y la adaptación climáticas.",
+       "points": 10.0,
+       "tier": 3
+      },
+      {
+       "i": 2,
+       "text": "Construir rápidamente más viviendas para garantizar unas condiciones de vida adecuadas.",
+       "points": 5.0,
+       "tier": 2
+      }
+     ]
+    }
+   ],
+   "buttons": {
+    "start_quiz_survey_text": "Empezar el juego",
+    "next_button_text": "Siguiente",
+    "previous_button_text": "Anterior",
+    "submit_button_text": "Siguiente"
+   },
+   "result": {
+    "icon": "1f6a7",
+    "html": "<h1>¡Bien hecho! La fase 1 está completa. </h1>\n<p>¡Lo estás haciendo genial, mantén el ritmo!</p>\nTu puntuación\n{{p:1}}\nPuntos obtenidos\n<h3>¿Seguimos?</h3>",
+    "button": "Siguiente fase →",
+    "target_phase": 2,
+    "title": "¡Bien hecho! La fase 1 está completa.",
+    "subtitle": "¡Lo estás haciendo genial, mantén el ritmo!",
+    "score_label": "Tu puntuación",
+    "score": "{{p:1}}",
+    "points_label": "Puntos obtenidos",
+    "continue": "¿Seguimos?"
+   }
+  },
+  {
+   "n": 2,
+   "intro": "<h1><strong>FASE 2 — 2031 a 2040</strong></h1>\n<h3>La economía circular se convierte en un eje central de las políticas europeas de neutralidad climática. Surgen nuevas tecnologías y la industria se moderniza rápidamente. La década está marcada por avances tecnológicos, pero también por nuevas vulnerabilidades geopolíticas y económicas.  </h3>",
+   "screens": [
+    {
+     "id": 17,
+     "title": "La presión sobre las materias primas vírgenes alcanza niveles históricos a nivel global y los gobiernos buscan soluciones.",
+     "html": "<h3>¿Cómo podemos avanzar en la reducción de la extracción de materias primas vírgenes?</h3>",
+     "image": "media/Building-under-construction-9.jpg",
+     "kind": "question",
+     "answers": [
+      {
+       "i": 0,
+       "text": "Mejora la eficiencia de extracción, garantizando así un suministro estable de materias primas vírgenes",
+       "points": 5.0,
+       "tier": 1
+      },
+      {
+       "i": 1,
+       "text": "Escala la reutilización y el reciclaje de alta calidad y crea mercados sólidos para materiales secundarios",
+       "points": 15.0,
+       "tier": 3
+      },
+      {
+       "i": 2,
+       "text": "Usa impuestos o precios para reflejar los costes ambientales de la extracción de materias primas vírgenes",
+       "points": 10.0,
+       "tier": 2
+      }
+     ]
+    },
+    {
+     "id": 18,
+     "title": "Las cadenas de valor fragmentadas de la construcción generan pérdidas de materiales que podrían reintegrarse en la economía.",
+     "html": "<h3>¿Cómo crear cadenas de valor más circulares con menores emisiones de GEI?</h3>",
+     "image": "media/Recycling-center-isometric-5.jpg",
+     "kind": "question",
+     "answers": [
+      {
+       "i": 0,
+       "text": "Crear centros regionales para la refabricación, reutilización y reciclaje avanzado, vinculados a la logística local y la simbiosis industrial, para reducir las emisiones de GEI del ciclo de vida.",
+       "points": 15.0,
+       "tier": 3
+      },
+      {
+       "i": 1,
+       "text": "Mejorar la eficiencia dentro de las cadenas de suministro existentes para reducir el desperdicio de material y disminuir costes sin cambios estructurales importantes.",
+       "points": 5.0,
+       "tier": 1
+      },
+      {
+       "i": 2,
+       "text": "Reducir las pérdidas de material mejorando la colaboración, estandarizando procesos y aumentando el reciclaje.",
+       "points": 10.0,
+       "tier": 2
+      }
+     ]
+    },
+    {
+     "id": 19,
+     "title": "La industria de materiales de construcción se enfrenta a objetivos climáticos cada vez más ambiciosos.",
+     "html": "<h3>¿Cómo se pueden modernizar las fábricas para lograr emisiones casi nulas?</h3>",
+     "image": "media/biofuel-power-station.jpg",
+     "kind": "question",
+     "answers": [
+      {
+       "i": 0,
+       "text": "Electrificación y energía renovable combinadas con prácticas circulares como el uso de insumos reciclados (chatarra de acero, casco de vidrio, escoria de alto horno en la producción de cemento) para reducir tanto las emisiones energéticas como las de proceso",
+       "points": 15.0,
+       "tier": 3
+      },
+      {
+       "i": 1,
+       "text": "Mejorar la eficiencia de las plantas, cambiar a fuentes de energía bajas en carbono y aumentar el uso de materiales reciclados cuando sea viable.",
+       "points": 10.0,
+       "tier": 2
+      },
+      {
+       "i": 2,
+       "text": "Depender de créditos de carbono y materiales importados.",
+       "points": 5.0,
+       "tier": 1
+      }
+     ]
+    },
+    {
+     "id": 20,
+     "title": "Los edificios diseñados sin adaptabilidad quedan obsoletos rápidamente, generando emisiones adicionales con nuevas construcciones y renovaciones.",
+     "html": "<h3>¿Cómo se puede prolongar la vida útil de los edificios?</h3>",
+     "image": "media/city.jpg",
+     "kind": "question",
+     "answers": [
+      {
+       "i": 0,
+       "text": "Implementar certificación y etiquetado ambiental basado en la evaluación del carbono del ciclo de vida para fomentar la rehabilitación.",
+       "points": 10.0,
+       "tier": 3
+      },
+      {
+       "i": 1,
+       "text": "Diseñar edificios para la adaptabilidad y longevidad: permitir distribuciones flexibles, diseñar para el desmontaje, usar materiales duraderos y reutilizables. Apoyar el mantenimiento y las reformas para evitar demoliciones prematuras",
+       "points": 15.0,
+       "tier": 2
+      },
+      {
+       "i": 2,
+       "text": "Maintain buildings through routine repairs and periodic renovations to delay the need for replacement. Use renewable energy during construction & renovation.",
+       "points": 5.0,
+       "tier": 1
+      }
+     ]
+    },
+    {
+     "id": 21,
+     "title": "El transporte de materiales de construcción pesados contribuye a las emisiones. Las prácticas de economía circular, como la reutilización local y la refabricación, pueden ayudar a reducir los GEI ",
+     "html": "<h3>¿Cómo se pueden reducir las emisiones del transporte mediante prácticas de economía circular en el sector de la construcción?</h3>",
+     "image": "media/warehouse9.jpg",
+     "kind": "question",
+     "answers": [
+      {
+       "i": 0,
+       "text": "Renovar la flota de transporte y mantener prácticas de producción y reutilización.",
+       "points": 5.0,
+       "tier": 2
+      },
+      {
+       "i": 1,
+       "text": "Promover materiales más ligeros y modulares para reducir desplazamientos y mejorar la eficiencia logística.",
+       "points": 10.0,
+       "tier": 1
+      },
+      {
+       "i": 2,
+       "text": "Crear redes regionales de reutilización y refabricación para reducir las distancias recorridas y la demanda de materiales primarios.",
+       "points": 15.0,
+       "tier": 3
+      }
+     ]
+    },
+    {
+     "id": 22,
+     "title": "Muchos materiales de construcción siguen perdiendo valor al final de la vida útil de un edificio. A pesar de su alto potencial de reutilización, la falta de sistemas organizados y mercados funcionales limita su reintegración en el ciclo productivo. ",
+     "html": "<h3>¿Qué podría acelerar la reutilización de materiales de construcción?</h3>",
+     "image": "media/Metropolis-Transportation-with-Elevated-Rail.jpg",
+     "kind": "question",
+     "answers": [
+      {
+       "i": 0,
+       "text": "A toda velocidad: crear un mercado europeo de materiales de construcción reutilizados (acero, vidrio plano, ladrillos y cemento), con certificación, normas de seguridad y trazabilidad total.",
+       "points": 15.0,
+       "tier": 3
+      },
+      {
+       "i": 1,
+       "text": "Limitar la reutilización a proyectos piloto o a pequeña escala para evaluar costes y riesgos antes de una adopción más amplia. Limitar la reutilización donde sea económicamente viable.",
+       "points": 10.0,
+       "tier": 2
+      },
+      {
+       "i": 2,
+       "text": "Desarrollar estándares de reutilización (y, mientras tanto, seguir fomentando la valorización y el reciclaje de residuos mediante mejores prácticas de eliminación).",
+       "points": 5.0,
+       "tier": 1
+      }
+     ]
+    },
+    {
+     "id": 50,
+     "title": "¡BONUS!",
+     "html": "<h3>¡Tus elecciones están dando sus frutos!<br><br>Con mayor circularidad, se crearon nuevos puestos de trabajo asociados a nuevos negocios como la demolición selectiva, el procesamiento de residuos para su reutilización y los servicios de construcción compartida.<br></h3>",
+     "image": "media/1f3c6.svg",
+     "kind": "bonus",
+     "answers": [
+      {
+       "i": 0,
+       "text": "¡Consigue 5 puntos!",
+       "points": 5.0,
+       "tier": 0
+      }
+     ]
+    },
+    {
+     "id": 43,
+     "title": "Las tensiones internacionales están comprometiendo gravemente el acceso a la arena de sílice para la producción de vidrio plano. Esta interrupción aumenta la presión sobre las cadenas de suministro y refuerza la necesidad de alternativas de materiales circulares. ",
+     "html": "<h3>¿Cuál es la mejor manera de responder a esto?</h3>",
+     "image": "media/Magazzino-zona-industriale-56.jpg",
+     "kind": "question",
+     "answers": [
+      {
+       "i": 0,
+       "text": "Maximizar el reciclaje de vidrio (uso de calcín), mejorar los sistemas de recogida y rediseñar productos para usar más materiales secundarios, reduciendo a la vez la demanda energética y las emisiones",
+       "points": 15.0,
+       "tier": 3
+      },
+      {
+       "i": 1,
+       "text": "Aumentar las tasas de reciclaje y mejorar la eficiencia en el uso de materias primas en la producción de vidrio.",
+       "points": 10.0,
+       "tier": 1
+      },
+      {
+       "i": 2,
+       "text": "Asegura fuentes alternativas de arena de sílice virgen y mejora la resiliencia de la cadena de suministro para mantener los niveles de producción.",
+       "points": 5.0,
+       "tier": 2
+      }
+     ]
+    },
+    {
+     "id": 44,
+     "title": "En 2038, el sector industrial se enfrenta a un aumento inesperado de las emisiones de GEI vinculado a una menor reutilización de materiales y a interrupciones en el suministro de materiales reciclados. La presión política y social exige respuestas urgentes. ",
+     "html": "<h3>¿Qué se debe hacer para frenar las emisiones fortaleciendo la economía circular?</h3>",
+     "image": "media/solar-farm-panels.jpg",
+     "kind": "question",
+     "answers": [
+      {
+       "i": 0,
+       "text": "Impón medidas urgentes de circularidad, incluidas mayores tasas de reutilización y una recogida selectiva más sólida.",
+       "points": 15.0,
+       "tier": 2
+      },
+      {
+       "i": 1,
+       "text": "Secure raw material supply via new suppliers and use efficiency and CO2 capture & storage (CCS) to manage rising emissions",
+       "points": 5.0,
+       "tier": 3
+      },
+      {
+       "i": 2,
+       "text": "Realiza auditorías rápidas de cadenas de valor circulares para identificar pérdidas de material y aplicar acciones correctivas.",
+       "points": 10.0,
+       "tier": 1
+      }
+     ]
+    }
+   ],
+   "buttons": {
+    "start_quiz_survey_text": "Empezar",
+    "next_button_text": "Siguiente",
+    "previous_button_text": "Anterior",
+    "submit_button_text": "Siguiente"
+   },
+   "result": {
+    "icon": "1f33f",
+    "html": "<h1>¡Bien hecho! La fase 2 está completa. </h1>\n<p>¡Lo estás haciendo genial, mantén el ritmo!</p>\n<strong>Tu puntuación</strong><br>\n{{sum:1,2}}\nPuntos obtenidos<br>\n<h3>¿Seguimos?</h3>",
+    "button": "Siguiente fase →",
+    "target_phase": 3,
+    "title": "¡Bien hecho! La fase 2 está completa.",
+    "subtitle": "¡Lo estás haciendo genial, mantén el ritmo!",
+    "score_label": "Tu puntuación",
+    "score": "{{sum:1,2}}",
+    "points_label": "Puntos obtenidos",
+    "continue": "¿Seguimos?"
+   }
+  },
+  {
+   "n": 3,
+   "intro": "<h1><strong>FASE 3 — 2041 a 2060</strong></h1>\n<h3>Europa avanza hacia la neutralidad de carbono. Las tecnologías avanzadas permiten recuperar casi todos los materiales, y la energía renovable domina la industria. Sin embargo, surgen nuevos retos con la creciente complejidad de los sistemas circulares.  </h3>",
+   "screens": [
+    {
+     "id": 28,
+     "title": "Debido a la descarbonización, necesitamos una renovación masiva de los edificios existentes. Además, se están demoliendo edificios antiguos. Existe un enorme potencial para la recuperación de materiales.  ",
+     "html": "<h3>¿Cómo se puede maximizar la recuperación de materiales?</h3>",
+     "image": "media/industrial-city-building1.jpg",
+     "kind": "question",
+     "answers": [
+      {
+       "i": 0,
+       "text": "Mediante el uso de desmontaje robótico para un desensamblaje selectivo preciso y la reutilización de materiales y componentes.",
+       "points": 15.0,
+       "tier": 3
+      },
+      {
+       "i": 1,
+       "text": "Mediante el uso de demolición selectiva para reciclar chatarra de acero, calcín de vidrio y arcilla de ladrillos.",
+       "points": 10.0,
+       "tier": 2
+      },
+      {
+       "i": 2,
+       "text": "Mediante el uso de demolición convencional y aumentando la recuperación de materiales de los residuos de construcción y demolición.",
+       "points": 5.0,
+       "tier": 1
+      }
+     ]
+    },
+    {
+     "id": 29,
+     "title": "La industria se acerca a las cero emisiones, pero persisten los residuos de materiales, las emisiones de procesos y la dependencia de las materias primas primarias. Una transición más profunda hacia la economía circular podría abordar estas fuentes restantes. ",
+     "html": "<h3>¿Cómo puede la economía circular apoyar el logro de cero emisiones?</h3>",
+     "image": "media/Magazzino-zona-industriale-56.jpg",
+     "kind": "question",
+     "answers": [
+      {
+       "i": 0,
+       "text": "Cerrar los bucles restantes maximizando la eficiencia de los materiales, aumentando la reutilización y el reciclaje, reemplazando los insumos con altas emisiones de carbono (por ejemplo, clínker en la producción de cemento) y utilizando la simbiosis industrial para eliminar las emisiones residuales en toda la cadena de valor.",
+       "points": 15.0,
+       "tier": 3
+      },
+      {
+       "i": 1,
+       "text": "Apoyar las cero emisiones aumentando las tasas de reciclaje, mejorando la eficiencia de los materiales y reduciendo la dependencia de las materias primas primarias siempre que sea posible.",
+       "points": 10.0,
+       "tier": 1
+      },
+      {
+       "i": 2,
+       "text": "Mantener la producción lineal basada en materias primas primarias y procesos intensivos en energía, confiando en la captura y almacenamiento de carbono.",
+       "points": 5.0,
+       "tier": 2
+      }
+     ]
+    },
+    {
+     "id": 30,
+     "title": "La digitalización apoya un entorno construido circular a través de herramientas como BIM y los pasaportes de materiales. Estas ayudan a permitir la reutilización, reducir los residuos y limitar la pérdida de recursos. ",
+     "html": "<h3>¿Cómo se pueden promover la circularidad de los materiales y la descarbonización en la construcción de edificios a través del rediseño?</h3>",
+     "image": "media/city-isometric-12.jpg",
+     "kind": "question",
+     "answers": [
+      {
+       "i": 0,
+       "text": "Rediseñar edificios para la circularidad utilizando herramientas digitales: aplicar BIM y pasaportes digitales de materiales para permitir el diseño modular, el desmontaje y la reutilización, optimizando al mismo tiempo la eficiencia de los materiales y las opciones de bajas emisiones de carbono a lo largo del ciclo de vida.",
+       "points": 15.0,
+       "tier": 3
+      },
+      {
+       "i": 1,
+       "text": "Mejorar el diseño de edificios mediante la digitalización para aumentar la eficiencia y reducir costes, con un enfoque limitado en la reutilización o circularidad de materiales.",
+       "points": 5.0,
+       "tier": 2
+      },
+      {
+       "i": 2,
+       "text": "Utilizar herramientas digitales en el diseño para mejorar la eficiencia de los materiales, rastrear materiales y apoyar el reciclaje y mejores procesos de construcción.",
+       "points": 10.0,
+       "tier": 1
+      }
+     ]
+    },
+    {
+     "id": 31,
+     "title": "A pesar de la descarbonización de las flotas, el transporte de materiales de construcción sigue contribuyendo a las emisiones. A medida que se expanden las prácticas circulares, como la reutilización local y las cadenas de suministro más cortas, los sistemas logísticos deben mejorar. ",
+     "html": "<h3>¿Cómo puede garantizarse un sistema de transporte neutro en carbono compatible con la economía circular en el sector de la construcción?</h3>",
+     "image": "media/industrial-factory-and-logistic-warehouse.jpg",
+     "kind": "question",
+     "answers": [
+      {
+       "i": 0,
+       "text": "Crear una red logística totalmente descarbonizada, integrando flotas de cero emisiones con centros regionales de recogida, reutilización y remanufactura.",
+       "points": 15.0,
+       "tier": 3
+      },
+      {
+       "i": 1,
+       "text": "Centrarse en electrificar la flota y mejorar la planificación logística – sin necesidad de reorganizar las cadenas de valor o promover la proximidad de materiales.",
+       "points": 10.0,
+       "tier": 2
+      },
+      {
+       "i": 2,
+       "text": "Descarbonizar completamente la flota es la prioridad. Los combustibles bajos en carbono y de cero emisiones pueden gestionar cadenas lineales largas y largas distancias de transporte.",
+       "points": 5.0,
+       "tier": 1
+      }
+     ]
+    },
+    {
+     "id": 51,
+     "title": "¡BONUS!",
+     "html": "<h3><strong>Tus elecciones hicieron posible minimizar el uso del suelo.<br><br>Como ahora consumimos menos, estamos utilizando entre un 13 % y un 34 % menos de m² de suelo al año. Necesitamos usar el suelo para la extracción de materias primas, el procesamiento, el transporte y también para construir. <br><br>Un menor uso del suelo conlleva una menor pérdida de biodiversidad y una menor eutrofización.<br></strong></h3>",
+     "image": "media/1f3c6.svg",
+     "kind": "bonus",
+     "answers": [
+      {
+       "i": 0,
+       "text": "¡Consigue 5 puntos!",
+       "points": 5.0,
+       "tier": 0
+      }
+     ]
+    },
+    {
+     "id": 32,
+     "title": "La consolidación de la construcción circular depende de reglas estables para la reutilización, los mercados de materiales y la producción baja en carbono.",
+     "html": "<h3>¿Cómo puede garantizarse esto?</h3>",
+     "image": "media/Tower-and-solar-panels-for-alternative-energy.jpg",
+     "kind": "question",
+     "answers": [
+      {
+       "i": 0,
+       "text": "Adoptar legislación vinculante de la UE con objetivos obligatorios para estándares de intercambio, reutilización, circularidad y trazabilidad.",
+       "points": 15.0,
+       "tier": 3
+      },
+      {
+       "i": 1,
+       "text": "Promover recomendaciones y buenas prácticas de forma voluntaria.",
+       "points": 5.0,
+       "tier": 1
+      },
+      {
+       "i": 2,
+       "text": "Ofrecer políticas coherentes para apoyar la producción industrial y garantizar un acceso fiable a los materiales, con mejoras graduales de las prácticas de sostenibilidad.",
+       "points": 10.0,
+       "tier": 2
+      }
+     ]
+    },
+    {
+     "id": 33,
+     "title": "Para 2050, la UE debe tomar las decisiones finales necesarias para lograr una neutralidad climática circular y sostenible. En la construcción, esto depende de si los principios de la economía circular se convierten en el modelo dominante. ",
+     "html": "<h3>¿Qué estrategia final debería adoptarse?</h3>",
+     "image": "media/city-2.jpg",
+     "kind": "question",
+     "answers": [
+      {
+       "i": 0,
+       "text": "Implantar la circularidad total mediante el uso compartido, la reutilización a gran escala, cadenas de materiales cortas, digitalización, logística descarbonizada y cooperación europea.",
+       "points": 15.0,
+       "tier": 3
+      },
+      {
+       "i": 1,
+       "text": "Reforzar gradualmente las prácticas circulares mediante mejoras incrementales de las políticas existentes.",
+       "points": 10.0,
+       "tier": 1
+      },
+      {
+       "i": 2,
+       "text": "Céntrate solo en la reducción de GEI y la captura de CO2 en los principales sectores emisores, como el cemento, el acero, los ladrillos y el vidrio plano.",
+       "points": 5.0,
+       "tier": 2
+      }
+     ]
+    }
+   ],
+   "buttons": {
+    "start_quiz_survey_text": "Empezar",
+    "next_button_text": "Siguiente",
+    "previous_button_text": "Anterior",
+    "submit_button_text": "Ver resultado"
+   },
+   "endings": [
+    {
+     "icon": "1f6a7",
+     "html": "<h1>Se han logrado avances, pero siguen quedando retos.</h1>\n<p>Las acciones actuales aún no son suficientes para cumplir los objetivos climáticos.<br>Tu puntuación: {{sum:1,2,3}} puntos de 330.</p>\n\n\n<p>¡Hola!</p>\n<p>Tus decisiones han mejorado la eficiencia de la cadena de valor de la construcción (extracción de materias primas, producción de cemento, vidrio plano, acero y ladrillo cerámico, construcción y rehabilitación, transporte y gestión del fin de vida). Ahora hay más reciclaje en toda la Unión Europea. </p>\n<p>Sin embargo, para satisfacer las necesidades de la población de la UE, se están construyendo cada vez más edificios nuevos (residenciales y de otro tipo). Para alcanzar los objetivos de neutralidad climática, hay que rehabilitar todos los edificios existentes y construir nuevas plantas de electricidad renovable, como parques eólicos marinos. Esta nueva construcción consume cantidades significativas de materiales con grandes impactos ambientales. Se están abriendo nuevas minas y canteras, y aumentan las importaciones de chatarra, arena y otros materiales desde fuera de Europa.   </p>\n<p>Este camino hacia la neutralidad de carbono no es circular y, como tal, tiene impactos ambientales negativos sobre la biodiversidad, los recursos hídricos, la calidad del aire, entre otros. Podría haber logrado una UE neutra en carbono de forma más fácil, barata y sostenible si hubiera adoptado un mayor grado de circularidad en sus decisiones. </p>\n<h2>¡Gracias!</h2>\n\n<hr>\n\n<h3>¿Quieres probar una estrategia diferente?</h3>",
+     "button": "Jugar de nuevo",
+     "target_phase": 1,
+     "min": 120.0,
+     "max": 189.0
+    },
+    {
+     "icon": "1f33f",
+     "html": "<h1>¡Se han logrado avances significativos!</h1>\n<p>La neutralidad climática de la UE está garantizada. Sin embargo, para lograrlo, el consumo de recursos naturales dentro y fuera de la UE ha aumentado hasta niveles preocupantes.<br>Tu puntuación: {{sum:1,2,3}} puntos de 330. </p>\n\n\n<p>¡Hola!</p>\n<p>Tus decisiones han mejorado la eficiencia de la cadena de valor de la construcción (extracción de materias primas, producción de cemento, vidrio plano, acero y ladrillo cerámico, construcción y rehabilitación, transporte y gestión del fin de vida). Ahora hay más reciclaje en toda la Unión Europea. </p>\n<p>Sin embargo, para satisfacer las necesidades de la población de la UE, se están construyendo cada vez más edificios nuevos (residenciales y de otro tipo). Para alcanzar los objetivos de neutralidad climática, hay que rehabilitar todos los edificios existentes y construir nuevas plantas de electricidad renovable, como parques eólicos marinos. Esta nueva construcción consume cantidades significativas de materiales con grandes impactos ambientales. Se están abriendo nuevas minas y canteras, y aumentan las importaciones de chatarra, arena y otros materiales desde fuera de Europa.   </p>\n<p>Este camino hacia la neutralidad de carbono no es circular y, como tal, tiene impactos ambientales negativos sobre la biodiversidad, los recursos hídricos, la calidad del aire, entre otros. Podría haber logrado una UE neutra en carbono de forma más fácil, barata y sostenible si hubiera adoptado un mayor grado de circularidad en sus decisiones. </p>\n<h2>¡Gracias!</h2>\n\n<hr>\n\n<h3>¿Quieres probar una estrategia diferente?</h3>",
+     "button": "Jugar de nuevo",
+     "target_phase": 1,
+     "min": 190.0,
+     "max": 259.0
+    },
+    {
+     "icon": "1f3c6",
+     "html": "<h1>¡Enhorabuena!</h1>\n<p>Tus decisiones han puesto al sector de la construcción en el camino correcto hacia la neutralidad climática.<br>Tu puntuación: {{sum:1,2,3}} puntos de 330.</p>\n\n\n<p>¡Hola!</p>\n<p>A lo largo del juego, has conseguido <strong>reducir las emisiones de GEI</strong> asociadas a la fabricación de materiales de construcción, su transporte y la construcción de edificios y parques eólicos marinos, a la vez que aumentabas la circularidad mediante rediseño, uso compartido, reutilización y reciclaje.</p>\n<p>Está alineado con los objetivos climáticos y medioambientales de la Unión Europea, mostrando que la cadena de valor de la construcción (extracción de materias primas, producción de cemento, vidrio, acero y ladrillo cerámico, construcción y rehabilitación, transporte y gestión del fin de vida) puede contribuir a una neutralidad climática circular y, por tanto, más sostenible.</p>\n<p>Sus resultados muestran que las decisiones bien informadas e integradas a lo largo de la cadena de valor satisfacen las necesidades de la ciudadanía de la UE, con menos consumo de recursos y menos emisiones.</p>\n<h2>¡Gracias!</h2>\n\n<hr>\n\n<h3>¿Quieres probar una estrategia diferente?</h3>",
+     "button": "Jugar de nuevo",
+     "target_phase": 1,
+     "min": 260.0,
+     "max": 330.0
+    }
+   ]
+  }
+ ]
+}
