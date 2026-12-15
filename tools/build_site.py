@@ -72,6 +72,17 @@ if __name__ == '__main__':
         d = os.path.join(DIST, path)
         os.makedirs(d, exist_ok=True)
         open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(out)
+    # painel de uso (estático; no servidor da LNEG recebe os dados por data.php, atrás de senha)
+    panel = os.path.join(DIST, 'panel')
+    shutil.copytree(os.path.join(APP, 'panel'), panel)
+    os.remove(os.path.join(panel, 'htaccess.txt'))
+    idx = os.path.join(panel, 'index.html')
+    html_panel = open(idx, encoding='utf-8').read().replace('{{VERSION}}', VERSION)
+    open(idx, 'w', encoding='utf-8').write(html_panel)
+    if PREVIEW:
+        os.remove(os.path.join(panel, 'data.php'))   # sem PHP no GitHub Pages: o painel pede os CSV
+    else:
+        shutil.copy(os.path.join(APP, 'panel', 'htaccess.txt'), os.path.join(panel, '.htaccess'))
     # páginas de acessibilidade (sem o motor do jogo)
     for slug, lang in (('acessibilidade', 'pt-pt'), ('accessibility', 'en')):
         body = open(os.path.join(APP, 'pages', f'{slug}.{lang}.html'), encoding='utf-8').read()

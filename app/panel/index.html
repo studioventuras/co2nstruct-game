@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Painel de uso – CO₂nstruct Serious Game</title>
+<link rel="icon" href="../media/favicon.png">
+<link rel="stylesheet" href="panel.css?v={{VERSION}}">
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Saltar para os dados</a>
+<header class="top">
+  <img src="../media/logo.png" alt="CO₂NSTRUCT" width="150" height="52">
+  <div>
+    <h1>Painel de uso do jogo</h1>
+    <p id="source" class="muted">A carregar dados…</p>
+  </div>
+</header>
+
+<main id="conteudo">
+  <section class="loader" id="loader" hidden>
+    <h2>Carregar ficheiros de registo</h2>
+    <p>Escolha um ou mais ficheiros <code>events-AAAA-MM.csv</code> (descarregados do servidor) e, se quiser, o
+      <code>historico-qsm-eventos.csv</code>. Os ficheiros são lidos só neste navegador: nada é enviado.</p>
+    <label class="file">
+      <input type="file" id="files" accept=".csv,text/csv" multiple>
+      <span>Escolher ficheiros CSV</span>
+    </label>
+  </section>
+
+  <form class="filters" id="filters" aria-label="Filtros" hidden>
+    <label>De <input type="month" id="from"></label>
+    <label>Até <input type="month" id="to"></label>
+    <label>Língua
+      <select id="lang">
+        <option value="">Todas</option>
+        <option value="en">Inglês</option>
+        <option value="pt-pt">Português</option>
+        <option value="es">Espanhol</option>
+        <option value="it">Italiano</option>
+        <option value="de">Alemão</option>
+        <option value="da">Dinamarquês</option>
+        <option value="el">Grego</option>
+      </select>
+    </label>
+    <label>Origem
+      <select id="origin">
+        <option value="">Todas</option>
+        <option value="new">Ferramenta nova</option>
+        <option value="qsm">Histórico do WordPress (QSM)</option>
+        <option value="amostra">Amostra simulada (teste)</option>
+      </select>
+    </label>
+    <button type="button" class="btn" id="export">Exportar CSV filtrado</button>
+    <button type="button" class="btn btn-outline" id="reload" hidden>Carregar outros ficheiros</button>
+  </form>
+
+  <div id="dashboard" hidden>
+    <section class="kpis" aria-label="Números principais" id="kpis"></section>
+    <div class="grid" id="charts"></div>
+  </div>
+</main>
+<script src="panel.js?v={{VERSION}}"></script>
+</body>
+</html>

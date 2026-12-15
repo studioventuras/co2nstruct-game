@@ -1,0 +1,7 @@
+# Painel de uso: acesso só com senha. O ficheiro de senhas fica FORA da pasta pública.
+# Criar no servidor (uma vez):  htpasswd -c /home/seriousgame-co2nstruct/co2nstruct-data/.htpasswd lneg
+AuthType Basic
+AuthName "Painel CO2NSTRUCT"
+AuthUserFile /home/seriousgame-co2nstruct/co2nstruct-data/.htpasswd
+Require valid-user
+Header set X-Robots-Tag "noindex, nofollow"

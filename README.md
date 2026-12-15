@@ -56,3 +56,18 @@ O GitHub só roda `build_site.py`; o conteúdo (`app/content/`) é gerado no Mac
 de dados do WordPress) nunca vai para o repositório.
 
 Para alterar textos: editar `tools/ui_strings.json` ou aplicar a MASTER, rodar `build_content.py`, fazer commit e push.
+
+## Painel de uso (`/panel/`)
+
+Página só de visualização, em português, que lê os registos anónimos de `api/track.php`:
+percurso fase a fase, partidas por mês, língua, perfil, pontuação final, final mostrado e esforço usado,
+com filtros (período, língua, origem), tabela por gráfico e botão "Exportar CSV filtrado".
+
+- **No servidor da LNEG:** os dados chegam por `panel/data.php`, que junta os `events-AAAA-MM.csv` de
+  `co2nstruct-data/` (fora da pasta pública). A pasta tem senha (`.htaccess` + `.htpasswd`):
+  `htpasswd -c /home/seriousgame-co2nstruct/co2nstruct-data/.htpasswd lneg`
+- **Histórico do WordPress:** `python3 tools/historical_events.py` gera `reports/historico-qsm-eventos.csv`;
+  copiá-lo para `co2nstruct-data/` faz o painel mostrar também as 743 partidas antigas (origem "QSM").
+- **Em qualquer outro lugar** (GitHub Pages, ficheiro local): o painel pede os CSV e lê-os só no navegador.
+- **Teste:** `python3 tools/make_sample_events.py` cria dados SIMULADOS em `reports/amostra/` (o painel avisa
+  em destaque quando os carrega). Nunca enviar estes ficheiros para o servidor.
